@@ -1,0 +1,1329 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome GPT-6.3 Astra</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif; background: #0b0d12; color: #e8eaf0; }
+  header { padding: 36px 24px 12px; max-width: 1200px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.03em; }
+  .lead { color: #aeb6c7; line-height: 1.6; max-width: 760px; }
+  .toolbar { position: sticky; top: 0; z-index: 2; background: rgba(11,13,18,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1d2330; }
+  .toolbar-inner { max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button { background: #171c27; color: #d5dbe8; border: 1px solid #2a3346; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  button.on { background: #e8eaf0; color: #111; border-color: #e8eaf0; }
+  button small { opacity: .7; }
+  input { margin-left: auto; background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; min-width: 200px; }
+  select { background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; }
+  main { max-width: 1200px; margin: 0 auto; padding: 20px 24px 60px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+  .card { background: #121722; border: 1px solid #222a3a; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .thumb { display: block; background: #000; aspect-ratio: 16/10; overflow: hidden; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .body { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  h2 { font-size: 15px; line-height: 1.45; margin: 0; font-weight: 600; }
+  .who, .stats { margin: 0; color: #9aa3b5; font-size: 13px; }
+  a { color: #9ec1ff; text-decoration: none; }
+  .meta { display: flex; gap: 6px; }
+  .cat, .tag { font-size: 12px; border-radius: 999px; padding: 2px 8px; background: #1c2433; color: #c5cede; }
+  .tag { background: #3a2a14; color: #f0c98a; }
+  .open { margin-top: auto; font-size: 13px; }
+  .empty { display: none; padding: 40px 24px; color: #9aa3b5; }
+  footer { max-width: 1200px; margin: 0 auto; padding: 0 24px 40px; color: #7d8799; font-size: 13px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Awesome GPT-6.3 Astra</h1>
+  <p class="lead">X 上用 GPT-6.3 Astra 做出来的作品汇总，共 113 条。每张卡片都能直接看到封面，并跳到原帖。互动数据读取于 2026-12-12 18:20（北京时间）。标了「灰测期」的是正式发布前的作品。</p>
+</header>
+<div class="toolbar"><div class="toolbar-inner">
+  <button class="on" data-cat="全部">全部</button><button data-cat="游戏">游戏 <small>22</small></button><button data-cat="3D/动画">3D/动画 <small>48</small></button><button data-cat="视频理解与剪辑">视频理解与剪辑 <small>4</small></button><button data-cat="网页/产品">网页/产品 <small>5</small></button><button data-cat="品牌/设计">品牌/设计 <small>2</small></button><button data-cat="代码演示">代码演示 <small>2</small></button><button data-cat="对比">对比 <small>30</small></button>
+  <select id="sort">
+    <option value="likes">按点赞</option>
+    <option value="views">按浏览</option>
+    <option value="time">按时间</option>
+  </select>
+  <input id="q" type="search" placeholder="搜索作品或作者">
+</div></div>
+<main id="grid">
+<article class="card" data-cat="视频理解与剪辑" data-likes="14619" data-views="1941790" data-time="2026-12-12 03:28 CST" data-text="给 astra 一段梅西对埃及的进球视频，让它分析埃及防线哪里出错、给每名球员打分，并做成带箭头和配音的战术讲解视频；剪辑、球员高亮、距离计算、配音、原创钢琴配乐都由 astra 完成，约 30 分钟 moustafa elhadary themoustafa_">
+  <a class="thumb" href="https://x.com/TheMoustafa_/status/2131471102853722370" target="_blank" rel="noopener">
+    <img src="media/2131471102853722370.jpg" alt="给 Astra 一段梅西对埃及的进球视频，让它分析埃及防线哪里出错、给每名球员打分，并做成带箭头和配音的战术讲解视频；剪辑、球员高亮、距离计算、配音、原创钢琴配乐都由 Astra 完成，约 30 分钟" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">视频理解与剪辑</span></div>
+    <h2>给 Astra 一段梅西对埃及的进球视频，让它分析埃及防线哪里出错、给每名球员打分，并做成带箭头和配音的战术讲解视频；剪辑、球员高亮、距离计算、配音、原创钢琴配乐都由 Astra 完成，约 30 分钟</h2>
+    <p class="who">Moustafa Elhadary <a href="https://x.com/TheMoustafa_/status/2131471102853722370" target="_blank" rel="noopener">@TheMoustafa_</a></p>
+    <p class="stats">1.5 万 赞 · 194.2 万 浏览 · 2026-12-12 03:28 CST</p>
+    <a class="open" href="https://x.com/TheMoustafa_/status/2131471102853722370" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="11741" data-views="2110182" data-time="2026-12-12 03:40 CST" data-text="一条提示词做出的破坏类游戏 aftershock（积木街区受撞击后连锁坍塌），可在浏览器游玩 matt shumer mattshumer_">
+  <a class="thumb" href="https://x.com/mattshumer_/status/2131474253505573013" target="_blank" rel="noopener">
+    <img src="media/2131474253505573013.jpg" alt="一条提示词做出的破坏类游戏 Aftershock（积木街区受撞击后连锁坍塌），可在浏览器游玩" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>一条提示词做出的破坏类游戏 Aftershock（积木街区受撞击后连锁坍塌），可在浏览器游玩</h2>
+    <p class="who">Matt Shumer <a href="https://x.com/mattshumer_/status/2131474253505573013" target="_blank" rel="noopener">@mattshumer_</a></p>
+    <p class="stats">1.2 万 赞 · 211 万 浏览 · 2026-12-12 03:40 CST</p>
+    <a class="open" href="https://x.com/mattshumer_/status/2131474253505573013" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="11517" data-views="1498925" data-time="2026-12-12 03:24 CST" data-text="在 blender 中重建 1966 年火灾烧毁、几乎没有影像的旧金山苏特罗浴场；astra 找到历史建筑图纸和数百张老照片，做出还原度很高的场景 sharif shameem sharifshameem">
+  <a class="thumb" href="https://x.com/sharifshameem/status/2131470229683548483" target="_blank" rel="noopener">
+    <img src="media/2131470229683548483.jpg" alt="在 Blender 中重建 1966 年火灾烧毁、几乎没有影像的旧金山苏特罗浴场；Astra 找到历史建筑图纸和数百张老照片，做出还原度很高的场景" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>在 Blender 中重建 1966 年火灾烧毁、几乎没有影像的旧金山苏特罗浴场；Astra 找到历史建筑图纸和数百张老照片，做出还原度很高的场景</h2>
+    <p class="who">Sharif Shameem <a href="https://x.com/sharifshameem/status/2131470229683548483" target="_blank" rel="noopener">@sharifshameem</a></p>
+    <p class="stats">1.2 万 赞 · 149.9 万 浏览 · 2026-12-12 03:24 CST</p>
+    <a class="open" href="https://x.com/sharifshameem/status/2131470229683548483" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="7388" data-views="561134" data-time="2026-12-12 03:35 CST" data-text="网页游戏 slopwater（外星海洋探索），作者称自己玩了好几个小时 theo - t3.gg theo">
+  <a class="thumb" href="https://x.com/theo/status/2131472985521607127" target="_blank" rel="noopener">
+    <img src="media/2131472985521607127.jpg" alt="网页游戏 Slopwater（外星海洋探索），作者称自己玩了好几个小时" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>网页游戏 Slopwater（外星海洋探索），作者称自己玩了好几个小时</h2>
+    <p class="who">Theo - t3.gg <a href="https://x.com/theo/status/2131472985521607127" target="_blank" rel="noopener">@theo</a></p>
+    <p class="stats">7,388 赞 · 56.1 万 浏览 · 2026-12-12 03:35 CST</p>
+    <a class="open" href="https://x.com/theo/status/2131472985521607127" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="6027" data-views="478395" data-time="2026-12-12 03:16 CST" data-text="一条提示词 + 持久模式跑约 24 小时做出的赛车游戏，含涂装赛车、看台与分屏对战 pietro schirano skirano">
+  <a class="thumb" href="https://x.com/skirano/status/2131468244158726622" target="_blank" rel="noopener">
+    <img src="media/2131468244158726622.jpg" alt="一条提示词 + 持久模式跑约 24 小时做出的赛车游戏，含涂装赛车、看台与分屏对战" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>一条提示词 + 持久模式跑约 24 小时做出的赛车游戏，含涂装赛车、看台与分屏对战</h2>
+    <p class="who">Pietro Schirano <a href="https://x.com/skirano/status/2131468244158726622" target="_blank" rel="noopener">@skirano</a></p>
+    <p class="stats">6,027 赞 · 47.8 万 浏览 · 2026-12-12 03:16 CST</p>
+    <a class="open" href="https://x.com/skirano/status/2131468244158726622" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="5797" data-views="588388" data-time="2026-12-12 03:16 CST" data-text="用 blender 重建已毁的伦敦水晶宫，作者称是见过模型做的最惊艳的 blender 场景之一 thomas ricouard dimillian">
+  <a class="thumb" href="https://x.com/Dimillian/status/2131468152685121921" target="_blank" rel="noopener">
+    <img src="media/2131468152685121921.jpg" alt="用 Blender 重建已毁的伦敦水晶宫，作者称是见过模型做的最惊艳的 Blender 场景之一" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>用 Blender 重建已毁的伦敦水晶宫，作者称是见过模型做的最惊艳的 Blender 场景之一</h2>
+    <p class="who">Thomas Ricouard <a href="https://x.com/Dimillian/status/2131468152685121921" target="_blank" rel="noopener">@Dimillian</a></p>
+    <p class="stats">5,797 赞 · 58.8 万 浏览 · 2026-12-12 03:16 CST</p>
+    <a class="open" href="https://x.com/Dimillian/status/2131468152685121921" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="5074" data-views="580941" data-time="2026-12-12 08:27 CST" data-text="50 分钟做出暴风雨中的战火欧洲城市游戏：燃烧车辆、体积雾、实时反射、僵尸群；blender 程序化生成 80 个网格，雷声实时合成，three.js 浏览器运行，仅 9.86 mb token gremlin tokengremlin">
+  <a class="thumb" href="https://x.com/TokenGremlin/status/2131546330287784256" target="_blank" rel="noopener">
+    <img src="media/2131546330287784256.jpg" alt="50 分钟做出暴风雨中的战火欧洲城市游戏：燃烧车辆、体积雾、实时反射、僵尸群；Blender 程序化生成 80 个网格，雷声实时合成，Three.js 浏览器运行，仅 9.86 MB" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>50 分钟做出暴风雨中的战火欧洲城市游戏：燃烧车辆、体积雾、实时反射、僵尸群；Blender 程序化生成 80 个网格，雷声实时合成，Three.js 浏览器运行，仅 9.86 MB</h2>
+    <p class="who">Token Gremlin <a href="https://x.com/TokenGremlin/status/2131546330287784256" target="_blank" rel="noopener">@TokenGremlin</a></p>
+    <p class="stats">5,074 赞 · 58.1 万 浏览 · 2026-12-12 08:27 CST</p>
+    <a class="open" href="https://x.com/TokenGremlin/status/2131546330287784256" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="4453" data-views="243049" data-time="2026-12-12 08:54 CST" data-text="1 小时 11 分钟做出完整 3d 世界，单个 html、不到 15 mb、无外部素材，浏览器直接运行（塞尔达风骑行：向日葵花海、湖畔、浮空岛） token gremlin tokengremlin">
+  <a class="thumb" href="https://x.com/TokenGremlin/status/2131553197080576035" target="_blank" rel="noopener">
+    <img src="media/2131553197080576035.jpg" alt="1 小时 11 分钟做出完整 3D 世界，单个 HTML、不到 15 MB、无外部素材，浏览器直接运行（塞尔达风骑行：向日葵花海、湖畔、浮空岛）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>1 小时 11 分钟做出完整 3D 世界，单个 HTML、不到 15 MB、无外部素材，浏览器直接运行（塞尔达风骑行：向日葵花海、湖畔、浮空岛）</h2>
+    <p class="who">Token Gremlin <a href="https://x.com/TokenGremlin/status/2131553197080576035" target="_blank" rel="noopener">@TokenGremlin</a></p>
+    <p class="stats">4,453 赞 · 24.3 万 浏览 · 2026-12-12 08:54 CST</p>
+    <a class="open" href="https://x.com/TokenGremlin/status/2131553197080576035" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="3687" data-views="531045" data-time="2026-12-12 07:42 CST" data-text="花 3 小时做出的《清明上河图》3d 世界，作者称还能开持续模式继续迭代 数字生命卡兹克 khazix0918">
+  <a class="thumb" href="https://x.com/Khazix0918/status/2131535183144996911" target="_blank" rel="noopener">
+    <img src="media/2131535183144996911.jpg" alt="花 3 小时做出的《清明上河图》3D 世界，作者称还能开持续模式继续迭代" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>花 3 小时做出的《清明上河图》3D 世界，作者称还能开持续模式继续迭代</h2>
+    <p class="who">数字生命卡兹克 <a href="https://x.com/Khazix0918/status/2131535183144996911" target="_blank" rel="noopener">@Khazix0918</a></p>
+    <p class="stats">3,687 赞 · 53.1 万 浏览 · 2026-12-12 07:42 CST</p>
+    <a class="open" href="https://x.com/Khazix0918/status/2131535183144996911" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="3587" data-views="253753" data-time="2026-12-12 07:58 CST" data-text="不到一小时用 three.js 做出黑暗奇幻 rpg：哥特大教堂、被淹庭院、巨型雕像、带动态披风的骑士；单个 9.3 mb html，零外部素材 token gremlin tokengremlin">
+  <a class="thumb" href="https://x.com/TokenGremlin/status/2131539183445446770" target="_blank" rel="noopener">
+    <img src="media/2131539183445446770.jpg" alt="不到一小时用 Three.js 做出黑暗奇幻 RPG：哥特大教堂、被淹庭院、巨型雕像、带动态披风的骑士；单个 9.3 MB HTML，零外部素材" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>不到一小时用 Three.js 做出黑暗奇幻 RPG：哥特大教堂、被淹庭院、巨型雕像、带动态披风的骑士；单个 9.3 MB HTML，零外部素材</h2>
+    <p class="who">Token Gremlin <a href="https://x.com/TokenGremlin/status/2131539183445446770" target="_blank" rel="noopener">@TokenGremlin</a></p>
+    <p class="stats">3,587 赞 · 25.4 万 浏览 · 2026-12-12 07:58 CST</p>
+    <a class="open" href="https://x.com/TokenGremlin/status/2131539183445446770" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="代码演示" data-likes="2774" data-views="197860" data-time="2026-12-12 10:38 CST" data-text="纯 c++ 渲染的日本乡间短片：零实拍素材，约 1 小时 7 分，19 个镜头、约 3,240 万多边形 studioyebisu studio_yebisu">
+  <a class="thumb" href="https://x.com/studio_yebisu/status/2131579293029597259" target="_blank" rel="noopener">
+    <img src="media/2131579293029597259.jpg" alt="纯 C++ 渲染的日本乡间短片：零实拍素材，约 1 小时 7 分，19 个镜头、约 3,240 万多边形" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">代码演示</span></div>
+    <h2>纯 C++ 渲染的日本乡间短片：零实拍素材，约 1 小时 7 分，19 个镜头、约 3,240 万多边形</h2>
+    <p class="who">StudioYebisu <a href="https://x.com/studio_yebisu/status/2131579293029597259" target="_blank" rel="noopener">@studio_yebisu</a></p>
+    <p class="stats">2,774 赞 · 19.8 万 浏览 · 2026-12-12 10:38 CST</p>
+    <a class="open" href="https://x.com/studio_yebisu/status/2131579293029597259" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="视频理解与剪辑" data-likes="2631" data-views="411630" data-time="2026-12-12 07:01 CST" data-text="把《街头霸王 6》对战录像交给 astra，做成解说视频 ち～ぽん✨🤔 gamemangaanime">
+  <a class="thumb" href="https://x.com/gamemangaanime/status/2131524861654876578" target="_blank" rel="noopener">
+    <img src="media/2131524861654876578.jpg" alt="把《街头霸王 6》对战录像交给 Astra，做成解说视频" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">视频理解与剪辑</span></div>
+    <h2>把《街头霸王 6》对战录像交给 Astra，做成解说视频</h2>
+    <p class="who">ち～ぽん✨🤔 <a href="https://x.com/gamemangaanime/status/2131524861654876578" target="_blank" rel="noopener">@gamemangaanime</a></p>
+    <p class="stats">2,631 赞 · 41.2 万 浏览 · 2026-12-12 07:01 CST</p>
+    <a class="open" href="https://x.com/gamemangaanime/status/2131524861654876578" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="1982" data-views="129364" data-time="2026-12-12 06:53 CST" data-text="gta 风格游戏：一条提示词加一次追问；35 个 3d 模型全部用 python 在 blender 从零生成，游戏跑在 three.js 上 chubby♨️ kimmonismus">
+  <a class="thumb" href="https://x.com/kimmonismus/status/2131522912675156443" target="_blank" rel="noopener">
+    <img src="media/2131522912675156443.jpg" alt="GTA 风格游戏：一条提示词加一次追问；35 个 3D 模型全部用 Python 在 Blender 从零生成，游戏跑在 Three.js 上" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>GTA 风格游戏：一条提示词加一次追问；35 个 3D 模型全部用 Python 在 Blender 从零生成，游戏跑在 Three.js 上</h2>
+    <p class="who">Chubby♨️ <a href="https://x.com/kimmonismus/status/2131522912675156443" target="_blank" rel="noopener">@kimmonismus</a></p>
+    <p class="stats">1,982 赞 · 12.9 万 浏览 · 2026-12-12 06:53 CST</p>
+    <a class="open" href="https://x.com/kimmonismus/status/2131522912675156443" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="1838" data-views="97283" data-time="2026-12-12 06:09 CST" data-text="用一周时间做出写实海洋模拟：5 万多个物种，各有记忆、内部结构与生命周期，可操控物种、键盘探索，1 小时等于 1 个月演化 peter vidani pter">
+  <a class="thumb" href="https://x.com/pter/status/2131511624758669562" target="_blank" rel="noopener">
+    <img src="media/2131511624758669562.jpg" alt="用一周时间做出写实海洋模拟：5 万多个物种，各有记忆、内部结构与生命周期，可操控物种、键盘探索，1 小时等于 1 个月演化" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>用一周时间做出写实海洋模拟：5 万多个物种，各有记忆、内部结构与生命周期，可操控物种、键盘探索，1 小时等于 1 个月演化</h2>
+    <p class="who">Peter Vidani <a href="https://x.com/pter/status/2131511624758669562" target="_blank" rel="noopener">@pter</a></p>
+    <p class="stats">1,838 赞 · 9.7 万 浏览 · 2026-12-12 06:09 CST</p>
+    <a class="open" href="https://x.com/pter/status/2131511624758669562" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="视频理解与剪辑" data-likes="1674" data-views="188220" data-time="2026-12-12 05:56 CST" data-text="让能理解动作和声音的 astra 解说一场大相扑，视频获取与剪辑全部由 astra 完成 agiラボ ctgptlb">
+  <a class="thumb" href="https://x.com/ctgptlb/status/2131508442670227759" target="_blank" rel="noopener">
+    <img src="media/2131508442670227759.jpg" alt="让能理解动作和声音的 Astra 解说一场大相扑，视频获取与剪辑全部由 Astra 完成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">视频理解与剪辑</span></div>
+    <h2>让能理解动作和声音的 Astra 解说一场大相扑，视频获取与剪辑全部由 Astra 完成</h2>
+    <p class="who">AGIラボ <a href="https://x.com/ctgptlb/status/2131508442670227759" target="_blank" rel="noopener">@ctgptlb</a></p>
+    <p class="stats">1,674 赞 · 18.8 万 浏览 · 2026-12-12 05:56 CST</p>
+    <a class="open" href="https://x.com/ctgptlb/status/2131508442670227759" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="1668" data-views="201453" data-time="2026-12-12 07:46 CST" data-text="花两小时用 blender 还原《流浪地球 2》经典太空电梯场景 数字生命卡兹克 khazix0918">
+  <a class="thumb" href="https://x.com/Khazix0918/status/2131536108823662964" target="_blank" rel="noopener">
+    <img src="media/2131536108823662964.jpg" alt="花两小时用 Blender 还原《流浪地球 2》经典太空电梯场景" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>花两小时用 Blender 还原《流浪地球 2》经典太空电梯场景</h2>
+    <p class="who">数字生命卡兹克 <a href="https://x.com/Khazix0918/status/2131536108823662964" target="_blank" rel="noopener">@Khazix0918</a></p>
+    <p class="stats">1,668 赞 · 20.1 万 浏览 · 2026-12-12 07:46 CST</p>
+    <a class="open" href="https://x.com/Khazix0918/status/2131536108823662964" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="1364" data-views="110602" data-time="2026-12-12 03:59 CST" data-text="利用原生音视频理解，做一只猫把水杯推下桌子的动画（含同步音效） gabriel chua gabrielchua">
+  <a class="thumb" href="https://x.com/gabrielchua/status/2131479019971555620" target="_blank" rel="noopener">
+    <img src="media/2131479019971555620.jpg" alt="利用原生音视频理解，做一只猫把水杯推下桌子的动画（含同步音效）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>利用原生音视频理解，做一只猫把水杯推下桌子的动画（含同步音效）</h2>
+    <p class="who">Gabriel Chua <a href="https://x.com/gabrielchua/status/2131479019971555620" target="_blank" rel="noopener">@gabrielchua</a></p>
+    <p class="stats">1,364 赞 · 11.1 万 浏览 · 2026-12-12 03:59 CST</p>
+    <a class="open" href="https://x.com/gabrielchua/status/2131479019971555620" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="1127" data-views="112679" data-time="2026-12-12 04:48 CST" data-text="同一段视频、同一提示词下 6.3 / 6.2 / opus 5.5 的剪辑能力对比 motion motion_so">
+  <a class="thumb" href="https://x.com/motion_so/status/2131491238235025830" target="_blank" rel="noopener">
+    <img src="media/2131491238235025830.jpg" alt="同一段视频、同一提示词下 6.3 / 6.2 / Opus 5.5 的剪辑能力对比" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>同一段视频、同一提示词下 6.3 / 6.2 / Opus 5.5 的剪辑能力对比</h2>
+    <p class="who">Motion <a href="https://x.com/motion_so/status/2131491238235025830" target="_blank" rel="noopener">@motion_so</a></p>
+    <p class="stats">1,127 赞 · 11.3 万 浏览 · 2026-12-12 04:48 CST</p>
+    <a class="open" href="https://x.com/motion_so/status/2131491238235025830" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="1067" data-views="187299" data-time="2026-12-05 23:34 CST" data-text="灰测期海难第一人称动画（作者标 6.3astra；界面路由时仍可能显示 6.2 标签）。巨浪与压迫感极强，中文圈早期出圈作品 vkdream veknqaq">
+  <a class="thumb" href="https://x.com/VeknQAQ/status/2129237918854303820" target="_blank" rel="noopener">
+    <img src="media/2129237918854303820.jpg" alt="灰测期海难第一人称动画（作者标 6.3Astra；界面路由时仍可能显示 6.2 标签）。巨浪与压迫感极强，中文圈早期出圈作品" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>灰测期海难第一人称动画（作者标 6.3Astra；界面路由时仍可能显示 6.2 标签）。巨浪与压迫感极强，中文圈早期出圈作品</h2>
+    <p class="who">VkDream <a href="https://x.com/VeknQAQ/status/2129237918854303820" target="_blank" rel="noopener">@VeknQAQ</a></p>
+    <p class="stats">1,067 赞 · 18.7 万 浏览 · 2026-12-05 23:34 CST</p>
+    <a class="open" href="https://x.com/VeknQAQ/status/2129237918854303820" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="993" data-views="524021" data-time="2026-12-06 08:17 CST" data-text="同参考同任务：astra 约 15 分钟 $5.38 vs opus 5.6 约 21 分钟 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2129369655806713966" target="_blank" rel="noopener">
+    <img src="media/2129369655806713966.jpg" alt="同参考同任务：Astra 约 15 分钟 $5.38 vs Opus 5.6 约 21 分钟" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同参考同任务：Astra 约 15 分钟 $5.38 vs Opus 5.6 约 21 分钟</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2129369655806713966" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">993 赞 · 52.4 万 浏览 · 2026-12-06 08:17 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2129369655806713966" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="品牌/设计" data-likes="993" data-views="47278" data-time="2026-12-12 03:21 CST" data-text="一条提示词做出 opened 产品整套品牌视觉（标志、界面、路演页） yahyavision yahyavision">
+  <a class="thumb" href="https://x.com/yahyavision/status/2131469524407091217" target="_blank" rel="noopener">
+    <img src="media/2131469524407091217.jpg" alt="一条提示词做出 Opened 产品整套品牌视觉（标志、界面、路演页）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">品牌/设计</span></div>
+    <h2>一条提示词做出 Opened 产品整套品牌视觉（标志、界面、路演页）</h2>
+    <p class="who">Yahyavision <a href="https://x.com/yahyavision/status/2131469524407091217" target="_blank" rel="noopener">@yahyavision</a></p>
+    <p class="stats">993 赞 · 4.7 万 浏览 · 2026-12-12 03:21 CST</p>
+    <a class="open" href="https://x.com/yahyavision/status/2131469524407091217" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="880" data-views="32586" data-time="2026-12-12 17:05 CST" data-text="浏览器里可体验的 afterlight 演示：从让它实现全局光照的 cleanroom 版本出发，扩展成更完整的实时演示 thomas ricouard dimillian">
+  <a class="thumb" href="https://x.com/Dimillian/status/2131676819099361417" target="_blank" rel="noopener">
+    <img src="media/2131676819099361417.jpg" alt="浏览器里可体验的 Afterlight 演示：从让它实现全局光照的 cleanroom 版本出发，扩展成更完整的实时演示" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>浏览器里可体验的 Afterlight 演示：从让它实现全局光照的 cleanroom 版本出发，扩展成更完整的实时演示</h2>
+    <p class="who">Thomas Ricouard <a href="https://x.com/Dimillian/status/2131676819099361417" target="_blank" rel="noopener">@Dimillian</a></p>
+    <p class="stats">880 赞 · 3.3 万 浏览 · 2026-12-12 17:05 CST</p>
+    <a class="open" href="https://x.com/Dimillian/status/2131676819099361417" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="780" data-views="53672" data-time="2026-12-12 05:53 CST" data-text="higgsfield 演示：全程代码逐帧动画，0% 视频生成 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131507598625255747" target="_blank" rel="noopener">
+    <img src="media/2131507598625255747.jpg" alt="Higgsfield 演示：全程代码逐帧动画，0% 视频生成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>Higgsfield 演示：全程代码逐帧动画，0% 视频生成</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131507598625255747" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">780 赞 · 5.4 万 浏览 · 2026-12-12 05:53 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131507598625255747" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="750" data-views="83339" data-time="2026-12-10 16:24 CST" data-text="约 1 小时纯 three.js 做出的高质量 3d 场景（画面为夜景东方龙等），灰测期英文圈爆款 o🌷 octoberry">
+  <a class="thumb" href="https://x.com/Octoberry/status/2130941699446734966" target="_blank" rel="noopener">
+    <img src="media/2130941699446734966.jpg" alt="约 1 小时纯 Three.js 做出的高质量 3D 场景（画面为夜景东方龙等），灰测期英文圈爆款" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>约 1 小时纯 Three.js 做出的高质量 3D 场景（画面为夜景东方龙等），灰测期英文圈爆款</h2>
+    <p class="who">O🌷 <a href="https://x.com/Octoberry/status/2130941699446734966" target="_blank" rel="noopener">@Octoberry</a></p>
+    <p class="stats">750 赞 · 8.3 万 浏览 · 2026-12-10 16:24 CST</p>
+    <a class="open" href="https://x.com/Octoberry/status/2130941699446734966" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="704" data-views="185889" data-time="2026-12-09 15:19 CST" data-text="灰测期末作：纯代码威严白龙，鳞片与云海细节拉满 vkdream veknqaq">
+  <a class="thumb" href="https://x.com/VeknQAQ/status/2130563014630015153" target="_blank" rel="noopener">
+    <img src="media/2130563014630015153.jpg" alt="灰测期末作：纯代码威严白龙，鳞片与云海细节拉满" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>灰测期末作：纯代码威严白龙，鳞片与云海细节拉满</h2>
+    <p class="who">VkDream <a href="https://x.com/VeknQAQ/status/2130563014630015153" target="_blank" rel="noopener">@VeknQAQ</a></p>
+    <p class="stats">704 赞 · 18.6 万 浏览 · 2026-12-09 15:19 CST</p>
+    <a class="open" href="https://x.com/VeknQAQ/status/2130563014630015153" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="666" data-views="37998" data-time="2026-12-12 04:34 CST" data-text="一条提示词、纯 three.js，1 小时 23 分做出空灵的 3d 世界，约 $9.74，只用了 pro 5 小时额度的 7%（原 @becc_a_ 条为转发此作品） bee thtbee_">
+  <a class="thumb" href="https://x.com/thtbee_/status/2131487743868051797" target="_blank" rel="noopener">
+    <img src="media/2131487743868051797.jpg" alt="一条提示词、纯 Three.js，1 小时 23 分做出空灵的 3D 世界，约 $9.74，只用了 Pro 5 小时额度的 7%（原 @Becc_a_ 条为转发此作品）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>一条提示词、纯 Three.js，1 小时 23 分做出空灵的 3D 世界，约 $9.74，只用了 Pro 5 小时额度的 7%（原 @Becc_a_ 条为转发此作品）</h2>
+    <p class="who">Bee <a href="https://x.com/thtbee_/status/2131487743868051797" target="_blank" rel="noopener">@thtbee_</a></p>
+    <p class="stats">666 赞 · 3.8 万 浏览 · 2026-12-12 04:34 CST</p>
+    <a class="open" href="https://x.com/thtbee_/status/2131487743868051797" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="564" data-views="39639" data-time="2026-12-12 04:41 CST" data-text="一条提示词做出 3d 俯视角撤离射击游戏，并写了一份 40 页的 3a 路线图；自己生成参考图，调用数百次工具 alex finn alexfinn">
+  <a class="thumb" href="https://x.com/AlexFinn/status/2131489665664664023" target="_blank" rel="noopener">
+    <img src="media/2131489665664664023.jpg" alt="一条提示词做出 3D 俯视角撤离射击游戏，并写了一份 40 页的 3A 路线图；自己生成参考图，调用数百次工具" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>一条提示词做出 3D 俯视角撤离射击游戏，并写了一份 40 页的 3A 路线图；自己生成参考图，调用数百次工具</h2>
+    <p class="who">Alex Finn <a href="https://x.com/AlexFinn/status/2131489665664664023" target="_blank" rel="noopener">@AlexFinn</a></p>
+    <p class="stats">564 赞 · 4 万 浏览 · 2026-12-12 04:41 CST</p>
+    <a class="open" href="https://x.com/AlexFinn/status/2131489665664664023" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="521" data-views="60099" data-time="2026-12-12 03:47 CST" data-text="同一段 xqc 吐槽 claude code 的视频，两模型都重建成体素动画并与他的声音同步 thehype. thehypedotnews">
+  <a class="thumb" href="https://x.com/thehypedotnews/status/2131475901363671415" target="_blank" rel="noopener">
+    <img src="media/2131475901363671415.jpg" alt="同一段 xQc 吐槽 Claude Code 的视频，两模型都重建成体素动画并与他的声音同步" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>同一段 xQc 吐槽 Claude Code 的视频，两模型都重建成体素动画并与他的声音同步</h2>
+    <p class="who">thehype. <a href="https://x.com/thehypedotnews/status/2131475901363671415" target="_blank" rel="noopener">@thehypedotnews</a></p>
+    <p class="stats">521 赞 · 6 万 浏览 · 2026-12-12 03:47 CST</p>
+    <a class="open" href="https://x.com/thehypedotnews/status/2131475901363671415" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="505" data-views="3042613" data-time="2026-12-09 05:59 CST" data-text="同题「做我最爱的猫」：astra / opus 5.6 / neon 4 耗时与费用对比 lumes lumesssss">
+  <a class="thumb" href="https://x.com/Lumesssss/status/2130421958408044773" target="_blank" rel="noopener">
+    <img src="media/2130421958408044773.jpg" alt="同题「做我最爱的猫」：Astra / Opus 5.6 / Neon 4 耗时与费用对比" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题「做我最爱的猫」：Astra / Opus 5.6 / Neon 4 耗时与费用对比</h2>
+    <p class="who">Lumes <a href="https://x.com/Lumesssss/status/2130421958408044773" target="_blank" rel="noopener">@Lumesssss</a></p>
+    <p class="stats">505 赞 · 304.3 万 浏览 · 2026-12-09 05:59 CST</p>
+    <a class="open" href="https://x.com/Lumesssss/status/2130421958408044773" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="453" data-views="24506" data-time="2026-12-12 07:28 CST" data-text="一条提示词一次做出 90 年代 spyro 风格平台跳跃游戏（blender + three.js），可直接游玩 chubby♨️ kimmonismus">
+  <a class="thumb" href="https://x.com/kimmonismus/status/2131531545668182490" target="_blank" rel="noopener">
+    <img src="media/2131531545668182490.jpg" alt="一条提示词一次做出 90 年代 Spyro 风格平台跳跃游戏（Blender + Three.js），可直接游玩" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>一条提示词一次做出 90 年代 Spyro 风格平台跳跃游戏（Blender + Three.js），可直接游玩</h2>
+    <p class="who">Chubby♨️ <a href="https://x.com/kimmonismus/status/2131531545668182490" target="_blank" rel="noopener">@kimmonismus</a></p>
+    <p class="stats">453 赞 · 2.5 万 浏览 · 2026-12-12 07:28 CST</p>
+    <a class="open" href="https://x.com/kimmonismus/status/2131531545668182490" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="322" data-views="97517" data-time="2026-12-08 01:15 CST" data-text="同题一句话建巨石阵场景：astra 对比 opus 5.6 ochob 0chob">
+  <a class="thumb" href="https://x.com/0chob/status/2129988062264307994" target="_blank" rel="noopener">
+    <img src="media/2129988062264307994.jpg" alt="同题一句话建巨石阵场景：Astra 对比 Opus 5.6" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题一句话建巨石阵场景：Astra 对比 Opus 5.6</h2>
+    <p class="who">Ochob <a href="https://x.com/0chob/status/2129988062264307994" target="_blank" rel="noopener">@0chob</a></p>
+    <p class="stats">322 赞 · 9.8 万 浏览 · 2026-12-08 01:15 CST</p>
+    <a class="open" href="https://x.com/0chob/status/2129988062264307994" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="316" data-views="50387" data-time="2026-12-06 17:54 CST" data-text="同题耗时对比：astra 约 12 分 vs opus 5.6 约 35 分 promptcat pr0mptcat">
+  <a class="thumb" href="https://x.com/pr0mptcat/status/2129514686630539387" target="_blank" rel="noopener">
+    <img src="media/2129514686630539387.jpg" alt="同题耗时对比：Astra 约 12 分 vs Opus 5.6 约 35 分" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题耗时对比：Astra 约 12 分 vs Opus 5.6 约 35 分</h2>
+    <p class="who">PromptCat <a href="https://x.com/pr0mptcat/status/2129514686630539387" target="_blank" rel="noopener">@pr0mptcat</a></p>
+    <p class="stats">316 赞 · 5 万 浏览 · 2026-12-06 17:54 CST</p>
+    <a class="open" href="https://x.com/pr0mptcat/status/2129514686630539387" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="311" data-views="15465" data-time="2026-12-12 05:26 CST" data-text="单提示词端到端 blender 完成整镜：线框到成片 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131500862757560344" target="_blank" rel="noopener">
+    <img src="media/2131500862757560344.jpg" alt="单提示词端到端 Blender 完成整镜：线框到成片" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>单提示词端到端 Blender 完成整镜：线框到成片</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131500862757560344" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">311 赞 · 1.5 万 浏览 · 2026-12-12 05:26 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131500862757560344" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="304" data-views="59442" data-time="2026-12-09 00:01 CST" data-text="高难度同题：astra 与 opus 5.6 都做出高水准，强调速度 promptcat pr0mptcat">
+  <a class="thumb" href="https://x.com/pr0mptcat/status/2130331962069917927" target="_blank" rel="noopener">
+    <img src="media/2130331962069917927.jpg" alt="高难度同题：Astra 与 Opus 5.6 都做出高水准，强调速度" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>高难度同题：Astra 与 Opus 5.6 都做出高水准，强调速度</h2>
+    <p class="who">PromptCat <a href="https://x.com/pr0mptcat/status/2130331962069917927" target="_blank" rel="noopener">@pr0mptcat</a></p>
+    <p class="stats">304 赞 · 5.9 万 浏览 · 2026-12-09 00:01 CST</p>
+    <a class="open" href="https://x.com/pr0mptcat/status/2130331962069917927" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="297" data-views="61185" data-time="2026-12-07 06:15 CST" data-text="早期双权限同参考同任务：astra vs opus 5.6 superior andreysuperior">
+  <a class="thumb" href="https://x.com/andreysuperior/status/2129701397130358853" target="_blank" rel="noopener">
+    <img src="media/2129701397130358853.jpg" alt="早期双权限同参考同任务：Astra vs Opus 5.6" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>早期双权限同参考同任务：Astra vs Opus 5.6</h2>
+    <p class="who">Superior <a href="https://x.com/andreysuperior/status/2129701397130358853" target="_blank" rel="noopener">@andreysuperior</a></p>
+    <p class="stats">297 赞 · 6.1 万 浏览 · 2026-12-07 06:15 CST</p>
+    <a class="open" href="https://x.com/andreysuperior/status/2129701397130358853" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="277" data-views="13927" data-time="2026-12-12 11:15 CST" data-text="用 fal + astra 6.3 做键盘跑酷游戏：跑得越久越快，开源、浏览器可玩（原 @cfenghub 条为转发此作品） kevin ngo kevin_t_ngo">
+  <a class="thumb" href="https://x.com/kevin_t_ngo/status/2131588668800565550" target="_blank" rel="noopener">
+    <img src="media/2131588668800565550.jpg" alt="用 fal + Astra 6.3 做键盘跑酷游戏：跑得越久越快，开源、浏览器可玩（原 @cfenghub 条为转发此作品）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>用 fal + Astra 6.3 做键盘跑酷游戏：跑得越久越快，开源、浏览器可玩（原 @cfenghub 条为转发此作品）</h2>
+    <p class="who">Kevin Ngo <a href="https://x.com/kevin_t_ngo/status/2131588668800565550" target="_blank" rel="noopener">@kevin_t_ngo</a></p>
+    <p class="stats">277 赞 · 1.4 万 浏览 · 2026-12-12 11:15 CST</p>
+    <a class="open" href="https://x.com/kevin_t_ngo/status/2131588668800565550" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="网页/产品" data-likes="256" data-views="14980" data-time="2026-12-06 13:05 CST" data-text="灰测期做出的「获奖级」网站，作者称接近 opus 5.5 审美 jayden davis jaydendavisnc">
+  <a class="thumb" href="https://x.com/JaydenDavisNC/status/2129442062491959653" target="_blank" rel="noopener">
+    <img src="media/2129442062491959653.jpg" alt="灰测期做出的「获奖级」网站，作者称接近 Opus 5.5 审美" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">网页/产品</span><span class="tag">灰测期</span></div>
+    <h2>灰测期做出的「获奖级」网站，作者称接近 Opus 5.5 审美</h2>
+    <p class="who">Jayden Davis <a href="https://x.com/JaydenDavisNC/status/2129442062491959653" target="_blank" rel="noopener">@JaydenDavisNC</a></p>
+    <p class="stats">256 赞 · 1.5 万 浏览 · 2026-12-06 13:05 CST</p>
+    <a class="open" href="https://x.com/JaydenDavisNC/status/2129442062491959653" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="226" data-views="21966" data-time="2026-12-06 07:37 CST" data-text="果冻鱿鱼一题：作者称 astra 成为「jelly king」 vib3coded vib3coded">
+  <a class="thumb" href="https://x.com/vib3coded/status/2129359644329910463" target="_blank" rel="noopener">
+    <img src="media/2129359644329910463.jpg" alt="果冻鱿鱼一题：作者称 Astra 成为「jelly king」" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>果冻鱿鱼一题：作者称 Astra 成为「jelly king」</h2>
+    <p class="who">Vib3Coded <a href="https://x.com/vib3coded/status/2129359644329910463" target="_blank" rel="noopener">@vib3coded</a></p>
+    <p class="stats">226 赞 · 2.2 万 浏览 · 2026-12-06 07:37 CST</p>
+    <a class="open" href="https://x.com/vib3coded/status/2129359644329910463" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="223" data-views="14072" data-time="2026-12-12 07:50 CST" data-text="让 astra 建一整座城市（higgsfield 出品） higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131537082774700214" target="_blank" rel="noopener">
+    <img src="media/2131537082774700214.jpg" alt="让 Astra 建一整座城市（Higgsfield 出品）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>让 Astra 建一整座城市（Higgsfield 出品）</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131537082774700214" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">223 赞 · 1.4 万 浏览 · 2026-12-12 07:50 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131537082774700214" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="215" data-views="33337" data-time="2026-12-10 23:51 CST" data-text="同题细节对比：astra 约 $7.44/21 分 vs opus 5.6 约 $13+/更久 promptcat pr0mptcat">
+  <a class="thumb" href="https://x.com/pr0mptcat/status/2131054081179357265" target="_blank" rel="noopener">
+    <img src="media/2131054081179357265.jpg" alt="同题细节对比：Astra 约 $7.44/21 分 vs Opus 5.6 约 $13+/更久" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题细节对比：Astra 约 $7.44/21 分 vs Opus 5.6 约 $13+/更久</h2>
+    <p class="who">PromptCat <a href="https://x.com/pr0mptcat/status/2131054081179357265" target="_blank" rel="noopener">@pr0mptcat</a></p>
+    <p class="stats">215 赞 · 3.3 万 浏览 · 2026-12-10 23:51 CST</p>
+    <a class="open" href="https://x.com/pr0mptcat/status/2131054081179357265" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="203" data-views="49825" data-time="2026-12-12 05:10 CST" data-text="玻璃泳池同题：astra 36 分钟 $12.47，fable 5.2 1 小时 30 分 $38.15，都用 three.js 独立完成 mr tactical mrtacticalx">
+  <a class="thumb" href="https://x.com/MrTacticalX/status/2131496869192769783" target="_blank" rel="noopener">
+    <img src="media/2131496869192769783.jpg" alt="玻璃泳池同题：Astra 36 分钟 $12.47，Fable 5.2 1 小时 30 分 $38.15，都用 three.js 独立完成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>玻璃泳池同题：Astra 36 分钟 $12.47，Fable 5.2 1 小时 30 分 $38.15，都用 three.js 独立完成</h2>
+    <p class="who">Mr Tactical <a href="https://x.com/MrTacticalX/status/2131496869192769783" target="_blank" rel="noopener">@MrTacticalX</a></p>
+    <p class="stats">203 赞 · 5 万 浏览 · 2026-12-12 05:10 CST</p>
+    <a class="open" href="https://x.com/MrTacticalX/status/2131496869192769783" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="186" data-views="13437" data-time="2026-12-12 17:24 CST" data-text="一条提示词做出、可在 chrome 离线运行的单个 html 文件作品（正文未说明具体玩法） chubby♨️ kimmonismus">
+  <a class="thumb" href="https://x.com/kimmonismus/status/2131681541709295912" target="_blank" rel="noopener">
+    <img src="media/2131681541709295912.jpg" alt="一条提示词做出、可在 Chrome 离线运行的单个 HTML 文件作品（正文未说明具体玩法）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>一条提示词做出、可在 Chrome 离线运行的单个 HTML 文件作品（正文未说明具体玩法）</h2>
+    <p class="who">Chubby♨️ <a href="https://x.com/kimmonismus/status/2131681541709295912" target="_blank" rel="noopener">@kimmonismus</a></p>
+    <p class="stats">186 赞 · 1.3 万 浏览 · 2026-12-12 17:24 CST</p>
+    <a class="open" href="https://x.com/kimmonismus/status/2131681541709295912" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="184" data-views="114194" data-time="2026-12-06 13:53 CST" data-text="《流浪地球》领航员号空间站，约 636kb 离线网页，配乐也由代码生成 fini.yang finiyang">
+  <a class="thumb" href="https://x.com/FiniYang/status/2129454274044133750" target="_blank" rel="noopener">
+    <img src="media/2129454274044133750.jpg" alt="《流浪地球》领航员号空间站，约 636KB 离线网页，配乐也由代码生成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>《流浪地球》领航员号空间站，约 636KB 离线网页，配乐也由代码生成</h2>
+    <p class="who">Fini.Yang <a href="https://x.com/FiniYang/status/2129454274044133750" target="_blank" rel="noopener">@FiniYang</a></p>
+    <p class="stats">184 赞 · 11.4 万 浏览 · 2026-12-06 13:53 CST</p>
+    <a class="open" href="https://x.com/FiniYang/status/2129454274044133750" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="184" data-views="10864" data-time="2026-12-08 07:20 CST" data-text="astra + tripo 雪地整冰车冬日模拟：扫出通往圣诞树的雪道 vib3coded vib3coded">
+  <a class="thumb" href="https://x.com/vib3coded/status/2130080037332295856" target="_blank" rel="noopener">
+    <img src="media/2130080037332295856.jpg" alt="Astra + Tripo 雪地整冰车冬日模拟：扫出通往圣诞树的雪道" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span><span class="tag">灰测期</span></div>
+    <h2>Astra + Tripo 雪地整冰车冬日模拟：扫出通往圣诞树的雪道</h2>
+    <p class="who">Vib3Coded <a href="https://x.com/vib3coded/status/2130080037332295856" target="_blank" rel="noopener">@vib3coded</a></p>
+    <p class="stats">184 赞 · 1.1 万 浏览 · 2026-12-08 07:20 CST</p>
+    <a class="open" href="https://x.com/vib3coded/status/2130080037332295856" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="184" data-views="10406" data-time="2026-12-12 05:40 CST" data-text="一条提示词、6 分钟做出曼哈顿 3d 场景（venice 平台演示） venice veniceai">
+  <a class="thumb" href="https://x.com/VeniceAI/status/2131504339529384133" target="_blank" rel="noopener">
+    <img src="media/2131504339529384133.jpg" alt="一条提示词、6 分钟做出曼哈顿 3D 场景（Venice 平台演示）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>一条提示词、6 分钟做出曼哈顿 3D 场景（Venice 平台演示）</h2>
+    <p class="who">Venice <a href="https://x.com/VeniceAI/status/2131504339529384133" target="_blank" rel="noopener">@VeniceAI</a></p>
+    <p class="stats">184 赞 · 1 万 浏览 · 2026-12-12 05:40 CST</p>
+    <a class="open" href="https://x.com/VeniceAI/status/2131504339529384133" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="175" data-views="21053" data-time="2026-12-12 06:08 CST" data-text="全部用代码制作的视频作品（原 @cfenghub 条转发此视频，称是参考图 + blender 无人机穿越） justin justingorya">
+  <a class="thumb" href="https://x.com/JustinGorya/status/2131511504440619425" target="_blank" rel="noopener">
+    <img src="media/2131511504440619425.jpg" alt="全部用代码制作的视频作品（原 @cfenghub 条转发此视频，称是参考图 + Blender 无人机穿越）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>全部用代码制作的视频作品（原 @cfenghub 条转发此视频，称是参考图 + Blender 无人机穿越）</h2>
+    <p class="who">Justin <a href="https://x.com/JustinGorya/status/2131511504440619425" target="_blank" rel="noopener">@JustinGorya</a></p>
+    <p class="stats">175 赞 · 2.1 万 浏览 · 2026-12-12 06:08 CST</p>
+    <a class="open" href="https://x.com/JustinGorya/status/2131511504440619425" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="174" data-views="26522" data-time="2026-12-06 18:54 CST" data-text="冰块雕刻圣诞树同题：astra vs opus 5.6 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2129530007483515107" target="_blank" rel="noopener">
+    <img src="media/2129530007483515107.jpg" alt="冰块雕刻圣诞树同题：Astra vs Opus 5.6" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>冰块雕刻圣诞树同题：Astra vs Opus 5.6</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2129530007483515107" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">174 赞 · 2.7 万 浏览 · 2026-12-06 18:54 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2129530007483515107" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="165" data-views="9897" data-time="2026-12-12 05:23 CST" data-text="让 astra 为自己拍短片并旁白，声画均由模型完成 alex getman alexgetmancom">
+  <a class="thumb" href="https://x.com/alexgetmancom/status/2131500103261384898" target="_blank" rel="noopener">
+    <img src="media/2131500103261384898.jpg" alt="让 Astra 为自己拍短片并旁白，声画均由模型完成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>让 Astra 为自己拍短片并旁白，声画均由模型完成</h2>
+    <p class="who">alex getman <a href="https://x.com/alexgetmancom/status/2131500103261384898" target="_blank" rel="noopener">@alexgetmancom</a></p>
+    <p class="stats">165 赞 · 9,897 浏览 · 2026-12-12 05:23 CST</p>
+    <a class="open" href="https://x.com/alexgetmancom/status/2131500103261384898" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="160" data-views="10350" data-time="2026-12-12 06:44 CST" data-text="整镜由代码构成，包括光线和反射（higgsfield 出品） higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131520535398076718" target="_blank" rel="noopener">
+    <img src="media/2131520535398076718.jpg" alt="整镜由代码构成，包括光线和反射（Higgsfield 出品）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>整镜由代码构成，包括光线和反射（Higgsfield 出品）</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131520535398076718" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">160 赞 · 1 万 浏览 · 2026-12-12 06:44 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131520535398076718" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="158" data-views="19397" data-time="2026-12-05 23:41 CST" data-text="灰测海浪 vs 作者此前 6.2 海浪测试的直观对比 heithon ufo2002616">
+  <a class="thumb" href="https://x.com/UFO2002616/status/2129239790524723617" target="_blank" rel="noopener">
+    <img src="media/2129239790524723617.jpg" alt="灰测海浪 vs 作者此前 6.2 海浪测试的直观对比" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>灰测海浪 vs 作者此前 6.2 海浪测试的直观对比</h2>
+    <p class="who">Heithon <a href="https://x.com/UFO2002616/status/2129239790524723617" target="_blank" rel="noopener">@UFO2002616</a></p>
+    <p class="stats">158 赞 · 1.9 万 浏览 · 2026-12-05 23:41 CST</p>
+    <a class="open" href="https://x.com/UFO2002616/status/2129239790524723617" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="152" data-views="8423" data-time="2026-12-11 19:02 CST" data-text="用 tripo 做拉力卡车，再用 astra 做沙漠拉力游戏：25 分钟，$15.45 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2131343973155582452" target="_blank" rel="noopener">
+    <img src="media/2131343973155582452.jpg" alt="用 Tripo 做拉力卡车，再用 Astra 做沙漠拉力游戏：25 分钟，$15.45" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span><span class="tag">灰测期</span></div>
+    <h2>用 Tripo 做拉力卡车，再用 Astra 做沙漠拉力游戏：25 分钟，$15.45</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2131343973155582452" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">152 赞 · 8,423 浏览 · 2026-12-11 19:02 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2131343973155582452" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="149" data-views="10558" data-time="2026-12-12 03:05 CST" data-text="@kristel_tech 在 jetbrains air 里用 astra 6.3 一条提示词做出 35 秒 three.js 水下短片 jetbrains jetbrains">
+  <a class="thumb" href="https://x.com/jetbrains/status/2131465293692334235" target="_blank" rel="noopener">
+    <img src="media/2131465293692334235.jpg" alt="@kristel_tech 在 JetBrains Air 里用 Astra 6.3 一条提示词做出 35 秒 Three.js 水下短片" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>@kristel_tech 在 JetBrains Air 里用 Astra 6.3 一条提示词做出 35 秒 Three.js 水下短片</h2>
+    <p class="who">JetBrains <a href="https://x.com/jetbrains/status/2131465293692334235" target="_blank" rel="noopener">@jetbrains</a></p>
+    <p class="stats">149 赞 · 1.1 万 浏览 · 2026-12-12 03:05 CST</p>
+    <a class="open" href="https://x.com/jetbrains/status/2131465293692334235" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="136" data-views="50145" data-time="2026-12-08 08:35 CST" data-text="同提示同参考：astra 约 14 分 $4.87 vs opus 5.6 约 20 分 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2130098864833097917" target="_blank" rel="noopener">
+    <img src="media/2130098864833097917.jpg" alt="同提示同参考：Astra 约 14 分 $4.87 vs Opus 5.6 约 20 分" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同提示同参考：Astra 约 14 分 $4.87 vs Opus 5.6 约 20 分</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2130098864833097917" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">136 赞 · 5 万 浏览 · 2026-12-08 08:35 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2130098864833097917" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="134" data-views="19377" data-time="2026-12-06 06:59 CST" data-text="同题：灰测 6.3 约 33 分 max vs 6.2 约 45 分 promptcat pr0mptcat">
+  <a class="thumb" href="https://x.com/pr0mptcat/status/2129349900185858255" target="_blank" rel="noopener">
+    <img src="media/2129349900185858255.jpg" alt="同题：灰测 6.3 约 33 分 Max vs 6.2 约 45 分" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题：灰测 6.3 约 33 分 Max vs 6.2 约 45 分</h2>
+    <p class="who">PromptCat <a href="https://x.com/pr0mptcat/status/2129349900185858255" target="_blank" rel="noopener">@pr0mptcat</a></p>
+    <p class="stats">134 赞 · 1.9 万 浏览 · 2026-12-06 06:59 CST</p>
+    <a class="open" href="https://x.com/pr0mptcat/status/2129349900185858255" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="134" data-views="14001" data-time="2026-12-12 07:44 CST" data-text="风车岛同题：astra 29 分钟 $6.97，fable 5.2 1 小时 43 分 $60.49 mr tactical mrtacticalx">
+  <a class="thumb" href="https://x.com/MrTacticalX/status/2131535538561655168" target="_blank" rel="noopener">
+    <img src="media/2131535538561655168.jpg" alt="风车岛同题：Astra 29 分钟 $6.97，Fable 5.2 1 小时 43 分 $60.49" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>风车岛同题：Astra 29 分钟 $6.97，Fable 5.2 1 小时 43 分 $60.49</h2>
+    <p class="who">Mr Tactical <a href="https://x.com/MrTacticalX/status/2131535538561655168" target="_blank" rel="noopener">@MrTacticalX</a></p>
+    <p class="stats">134 赞 · 1.4 万 浏览 · 2026-12-12 07:44 CST</p>
+    <a class="open" href="https://x.com/MrTacticalX/status/2131535538561655168" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="125" data-views="5103" data-time="2026-12-06 13:59 CST" data-text="不到 30 分钟用 three.js 做出汽车 3d 展示 jayden davis jaydendavisnc">
+  <a class="thumb" href="https://x.com/JaydenDavisNC/status/2129455697033322724" target="_blank" rel="noopener">
+    <img src="media/2129455697033322724.jpg" alt="不到 30 分钟用 Three.js 做出汽车 3D 展示" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>不到 30 分钟用 Three.js 做出汽车 3D 展示</h2>
+    <p class="who">Jayden Davis <a href="https://x.com/JaydenDavisNC/status/2129455697033322724" target="_blank" rel="noopener">@JaydenDavisNC</a></p>
+    <p class="stats">125 赞 · 5,103 浏览 · 2026-12-06 13:59 CST</p>
+    <a class="open" href="https://x.com/JaydenDavisNC/status/2129455697033322724" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="121" data-views="17097" data-time="2026-12-12 10:40 CST" data-text="马斯克头像建模：作者自做的 6.2 vs 6.3 对比，6.3 接近真人雕琢 dzy j4kcdq">
+  <a class="thumb" href="https://x.com/j4kcdq/status/2131579793409745298" target="_blank" rel="noopener">
+    <img src="media/2131579793409745298.jpg" alt="马斯克头像建模：作者自做的 6.2 vs 6.3 对比，6.3 接近真人雕琢" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>马斯克头像建模：作者自做的 6.2 vs 6.3 对比，6.3 接近真人雕琢</h2>
+    <p class="who">Dzy <a href="https://x.com/j4kcdq/status/2131579793409745298" target="_blank" rel="noopener">@j4kcdq</a></p>
+    <p class="stats">121 赞 · 1.7 万 浏览 · 2026-12-12 10:40 CST</p>
+    <a class="open" href="https://x.com/j4kcdq/status/2131579793409745298" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="121" data-views="16859" data-time="2026-12-11 06:00 CST" data-text="果冻物理：astra 比 opus 5.5 快约 4 分钟、便宜约 20% vib3coded vib3coded">
+  <a class="thumb" href="https://x.com/vib3coded/status/2131147010770100657" target="_blank" rel="noopener">
+    <img src="media/2131147010770100657.jpg" alt="果冻物理：Astra 比 Opus 5.5 快约 4 分钟、便宜约 20%" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>果冻物理：Astra 比 Opus 5.5 快约 4 分钟、便宜约 20%</h2>
+    <p class="who">Vib3Coded <a href="https://x.com/vib3coded/status/2131147010770100657" target="_blank" rel="noopener">@vib3coded</a></p>
+    <p class="stats">121 赞 · 1.7 万 浏览 · 2026-12-11 06:00 CST</p>
+    <a class="open" href="https://x.com/vib3coded/status/2131147010770100657" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="网页/产品" data-likes="118" data-views="9080" data-time="2026-12-07 07:33 CST" data-text="网站/ui 审美对比帖：作者展示 astra 少提示下的设计决策 jayden davis jaydendavisnc">
+  <a class="thumb" href="https://x.com/JaydenDavisNC/status/2129720956176183732" target="_blank" rel="noopener">
+    <img src="media/2129720956176183732.jpg" alt="网站/UI 审美对比帖：作者展示 Astra 少提示下的设计决策" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">网页/产品</span><span class="tag">灰测期</span></div>
+    <h2>网站/UI 审美对比帖：作者展示 Astra 少提示下的设计决策</h2>
+    <p class="who">Jayden Davis <a href="https://x.com/JaydenDavisNC/status/2129720956176183732" target="_blank" rel="noopener">@JaydenDavisNC</a></p>
+    <p class="stats">118 赞 · 9,080 浏览 · 2026-12-07 07:33 CST</p>
+    <a class="open" href="https://x.com/JaydenDavisNC/status/2129720956176183732" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="116" data-views="31298" data-time="2026-12-05 23:37 CST" data-text="vkdream 另一条灰测动画，称简单任务已难满足 6.3 vkdream veknqaq">
+  <a class="thumb" href="https://x.com/VeknQAQ/status/2129238809409912927" target="_blank" rel="noopener">
+    <img src="media/2129238809409912927.jpg" alt="VkDream 另一条灰测动画，称简单任务已难满足 6.3" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>VkDream 另一条灰测动画，称简单任务已难满足 6.3</h2>
+    <p class="who">VkDream <a href="https://x.com/VeknQAQ/status/2129238809409912927" target="_blank" rel="noopener">@VeknQAQ</a></p>
+    <p class="stats">116 赞 · 3.1 万 浏览 · 2026-12-05 23:37 CST</p>
+    <a class="open" href="https://x.com/VeknQAQ/status/2129238809409912927" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="109" data-views="5605" data-time="2026-12-09 19:29 CST" data-text="果冻岛同题：minimax m4 与 astra 竞争对照 vib3coded vib3coded">
+  <a class="thumb" href="https://x.com/vib3coded/status/2130625902057070867" target="_blank" rel="noopener">
+    <img src="media/2130625902057070867.jpg" alt="果冻岛同题：MiniMax M4 与 Astra 竞争对照" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>果冻岛同题：MiniMax M4 与 Astra 竞争对照</h2>
+    <p class="who">Vib3Coded <a href="https://x.com/vib3coded/status/2130625902057070867" target="_blank" rel="noopener">@vib3coded</a></p>
+    <p class="stats">109 赞 · 5,605 浏览 · 2026-12-09 19:29 CST</p>
+    <a class="open" href="https://x.com/vib3coded/status/2130625902057070867" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="98" data-views="8782" data-time="2026-12-12 06:24 CST" data-text="rust 编写的僵尸游戏「last light: manhattan」：不用 ue 和 three.js，建模、绑定、动作都由 astra 自己做，约 20 分钟 ノトフ（川本龍）／dreamcore notf">
+  <a class="thumb" href="https://x.com/notf/status/2131515537612214365" target="_blank" rel="noopener">
+    <img src="media/2131515537612214365.jpg" alt="Rust 编写的僵尸游戏「LAST LIGHT: MANHATTAN」：不用 UE 和 Three.js，建模、绑定、动作都由 Astra 自己做，约 20 分钟" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>Rust 编写的僵尸游戏「LAST LIGHT: MANHATTAN」：不用 UE 和 Three.js，建模、绑定、动作都由 Astra 自己做，约 20 分钟</h2>
+    <p class="who">ノトフ（川本龍）／DreamCore <a href="https://x.com/notf/status/2131515537612214365" target="_blank" rel="noopener">@notf</a></p>
+    <p class="stats">98 赞 · 8,782 浏览 · 2026-12-12 06:24 CST</p>
+    <a class="open" href="https://x.com/notf/status/2131515537612214365" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="97" data-views="8920" data-time="2026-12-12 15:18 CST" data-text="同角色贯穿多镜头的短片，全程代码生成 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131649837619945859" target="_blank" rel="noopener">
+    <img src="media/2131649837619945859.jpg" alt="同角色贯穿多镜头的短片，全程代码生成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>同角色贯穿多镜头的短片，全程代码生成</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131649837619945859" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">97 赞 · 8,920 浏览 · 2026-12-12 15:18 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131649837619945859" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="93" data-views="17045" data-time="2026-12-07 18:23 CST" data-text="同提示同参考：astra routed 约 15 分 $4.69 领先 opus 5.6 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2129884509847814263" target="_blank" rel="noopener">
+    <img src="media/2129884509847814263.jpg" alt="同提示同参考：Astra routed 约 15 分 $4.69 领先 Opus 5.6" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同提示同参考：Astra routed 约 15 分 $4.69 领先 Opus 5.6</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2129884509847814263" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">93 赞 · 1.7 万 浏览 · 2026-12-07 18:23 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2129884509847814263" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="83" data-views="8816" data-time="2026-12-12 04:42 CST" data-text="同样素材、同样提示词的剪辑对比，作者称 astra 6.3 在节奏把控上很好 ilker ailker">
+  <a class="thumb" href="https://x.com/ailker/status/2131489754168615169" target="_blank" rel="noopener">
+    <img src="media/2131489754168615169.jpg" alt="同样素材、同样提示词的剪辑对比，作者称 Astra 6.3 在节奏把控上很好" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>同样素材、同样提示词的剪辑对比，作者称 Astra 6.3 在节奏把控上很好</h2>
+    <p class="who">ilker <a href="https://x.com/ailker/status/2131489754168615169" target="_blank" rel="noopener">@ailker</a></p>
+    <p class="stats">83 赞 · 8,816 浏览 · 2026-12-12 04:42 CST</p>
+    <a class="open" href="https://x.com/ailker/status/2131489754168615169" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="81" data-views="2859" data-time="2026-12-10 05:18 CST" data-text="astra + tripo 做出的冬日拉力游戏片段 vib3coded vib3coded">
+  <a class="thumb" href="https://x.com/vib3coded/status/2130774108917150079" target="_blank" rel="noopener">
+    <img src="media/2130774108917150079.jpg" alt="Astra + Tripo 做出的冬日拉力游戏片段" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span><span class="tag">灰测期</span></div>
+    <h2>Astra + Tripo 做出的冬日拉力游戏片段</h2>
+    <p class="who">Vib3Coded <a href="https://x.com/vib3coded/status/2130774108917150079" target="_blank" rel="noopener">@vib3coded</a></p>
+    <p class="stats">81 赞 · 2,859 浏览 · 2026-12-10 05:18 CST</p>
+    <a class="open" href="https://x.com/vib3coded/status/2130774108917150079" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="80" data-views="5083" data-time="2026-12-12 06:15 CST" data-text="同一提示词为 devin bots 的 slack 新功能做 3d 发布视频 samyok samyok">
+  <a class="thumb" href="https://x.com/samyok/status/2131513339679588546" target="_blank" rel="noopener">
+    <img src="media/2131513339679588546.jpg" alt="同一提示词为 Devin bots 的 Slack 新功能做 3D 发布视频" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>同一提示词为 Devin bots 的 Slack 新功能做 3D 发布视频</h2>
+    <p class="who">samyok <a href="https://x.com/samyok/status/2131513339679588546" target="_blank" rel="noopener">@samyok</a></p>
+    <p class="stats">80 赞 · 5,083 浏览 · 2026-12-12 06:15 CST</p>
+    <a class="open" href="https://x.com/samyok/status/2131513339679588546" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="79" data-views="4679" data-time="2026-12-12 15:56 CST" data-text="展示材质表现：代码建场景后自检帧画面 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131659460141879553" target="_blank" rel="noopener">
+    <img src="media/2131659460141879553.jpg" alt="展示材质表现：代码建场景后自检帧画面" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>展示材质表现：代码建场景后自检帧画面</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131659460141879553" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">79 赞 · 4,679 浏览 · 2026-12-12 15:56 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131659460141879553" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="视频理解与剪辑" data-likes="78" data-views="6740" data-time="2026-12-12 12:38 CST" data-text="偶像风歌曲 mv 演示，并追加要求在静态图上加口型同步 なゆえんじん nayuengin">
+  <a class="thumb" href="https://x.com/nayuengin/status/2131609650802176153" target="_blank" rel="noopener">
+    <img src="media/2131609650802176153.jpg" alt="偶像风歌曲 MV 演示，并追加要求在静态图上加口型同步" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">视频理解与剪辑</span></div>
+    <h2>偶像风歌曲 MV 演示，并追加要求在静态图上加口型同步</h2>
+    <p class="who">なゆえんじん <a href="https://x.com/nayuengin/status/2131609650802176153" target="_blank" rel="noopener">@nayuengin</a></p>
+    <p class="stats">78 赞 · 6,740 浏览 · 2026-12-12 12:38 CST</p>
+    <a class="open" href="https://x.com/nayuengin/status/2131609650802176153" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="63" data-views="5080" data-time="2026-12-07 15:51 CST" data-text="灰测期「瓶中世界」，提示词很短但效果出乎意料 max maxq5xs">
+  <a class="thumb" href="https://x.com/Maxq5xs/status/2129846283603186062" target="_blank" rel="noopener">
+    <img src="media/2129846283603186062.jpg" alt="灰测期「瓶中世界」，提示词很短但效果出乎意料" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>灰测期「瓶中世界」，提示词很短但效果出乎意料</h2>
+    <p class="who">Max <a href="https://x.com/Maxq5xs/status/2129846283603186062" target="_blank" rel="noopener">@Maxq5xs</a></p>
+    <p class="stats">63 赞 · 5,080 浏览 · 2026-12-07 15:51 CST</p>
+    <a class="open" href="https://x.com/Maxq5xs/status/2129846283603186062" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="60" data-views="5380" data-time="2026-12-08 05:39 CST" data-text="同模型同任务：是否接入 tripo 的增益对比 promptcat pr0mptcat">
+  <a class="thumb" href="https://x.com/pr0mptcat/status/2130054677752385612" target="_blank" rel="noopener">
+    <img src="media/2130054677752385612.jpg" alt="同模型同任务：是否接入 Tripo 的增益对比" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同模型同任务：是否接入 Tripo 的增益对比</h2>
+    <p class="who">PromptCat <a href="https://x.com/pr0mptcat/status/2130054677752385612" target="_blank" rel="noopener">@pr0mptcat</a></p>
+    <p class="stats">60 赞 · 5,380 浏览 · 2026-12-08 05:39 CST</p>
+    <a class="open" href="https://x.com/pr0mptcat/status/2130054677752385612" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="代码演示" data-likes="59" data-views="6359" data-time="2026-12-12 16:23 CST" data-text="完整天气模拟：建 3d 场景并写天气逻辑 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131666142129537058" target="_blank" rel="noopener">
+    <img src="media/2131666142129537058.jpg" alt="完整天气模拟：建 3D 场景并写天气逻辑" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">代码演示</span></div>
+    <h2>完整天气模拟：建 3D 场景并写天气逻辑</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131666142129537058" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">59 赞 · 6,359 浏览 · 2026-12-12 16:23 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131666142129537058" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="57" data-views="3424" data-time="2026-12-11 05:42 CST" data-text="同提示：astra xhigh 约 24 分 $5.67 vs minimax m4 iryhaaa iryhacodex">
+  <a class="thumb" href="https://x.com/IryhaCodex/status/2131142618591777056" target="_blank" rel="noopener">
+    <img src="media/2131142618591777056.jpg" alt="同提示：Astra XHigh 约 24 分 $5.67 vs MiniMax M4" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同提示：Astra XHigh 约 24 分 $5.67 vs MiniMax M4</h2>
+    <p class="who">Iryhaaa <a href="https://x.com/IryhaCodex/status/2131142618591777056" target="_blank" rel="noopener">@IryhaCodex</a></p>
+    <p class="stats">57 赞 · 3,424 浏览 · 2026-12-11 05:42 CST</p>
+    <a class="open" href="https://x.com/IryhaCodex/status/2131142618591777056" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="57" data-views="2762" data-time="2026-12-08 19:23 CST" data-text="灰测期用 astra 做碎石路拉力游戏，并加入 tripo 的 3d 车：32 分钟，$17.45 ninjacodex n1njacodex">
+  <a class="thumb" href="https://x.com/N1njaCodex/status/2130261947807588796" target="_blank" rel="noopener">
+    <img src="media/2130261947807588796.jpg" alt="灰测期用 Astra 做碎石路拉力游戏，并加入 Tripo 的 3D 车：32 分钟，$17.45" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span><span class="tag">灰测期</span></div>
+    <h2>灰测期用 Astra 做碎石路拉力游戏，并加入 Tripo 的 3D 车：32 分钟，$17.45</h2>
+    <p class="who">NinjaCodex <a href="https://x.com/N1njaCodex/status/2130261947807588796" target="_blank" rel="noopener">@N1njaCodex</a></p>
+    <p class="stats">57 赞 · 2,762 浏览 · 2026-12-08 19:23 CST</p>
+    <a class="open" href="https://x.com/N1njaCodex/status/2130261947807588796" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="51" data-views="6398" data-time="2026-12-12 16:59 CST" data-text="为卡车车身反光而搭的整段纽约街区 3d（astra + blender + higgsfield） higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131675348559700403" target="_blank" rel="noopener">
+    <img src="media/2131675348559700403.jpg" alt="为卡车车身反光而搭的整段纽约街区 3D（Astra + Blender + Higgsfield）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>为卡车车身反光而搭的整段纽约街区 3D（Astra + Blender + Higgsfield）</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131675348559700403" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">51 赞 · 6,398 浏览 · 2026-12-12 16:59 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131675348559700403" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="50" data-views="12868" data-time="2026-12-05 22:53 CST" data-text="灰测鹈鹕骑车，连脚部褶皱都做出来 vkdream veknqaq">
+  <a class="thumb" href="https://x.com/VeknQAQ/status/2129227731921666155" target="_blank" rel="noopener">
+    <img src="media/2129227731921666155.jpg" alt="灰测鹈鹕骑车，连脚部褶皱都做出来" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>灰测鹈鹕骑车，连脚部褶皱都做出来</h2>
+    <p class="who">VkDream <a href="https://x.com/VeknQAQ/status/2129227731921666155" target="_blank" rel="noopener">@VeknQAQ</a></p>
+    <p class="stats">50 赞 · 1.3 万 浏览 · 2026-12-05 22:53 CST</p>
+    <a class="open" href="https://x.com/VeknQAQ/status/2129227731921666155" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="50" data-views="3840" data-time="2026-12-06 21:48 CST" data-text="纯 three.js：红热球 vs 9 个圣诞物品同题 noclipepe noclipepe">
+  <a class="thumb" href="https://x.com/noclipepe/status/2129573576575758528" target="_blank" rel="noopener">
+    <img src="media/2129573576575758528.jpg" alt="纯 three.js：红热球 vs 9 个圣诞物品同题" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>纯 three.js：红热球 vs 9 个圣诞物品同题</h2>
+    <p class="who">noclipepe <a href="https://x.com/noclipepe/status/2129573576575758528" target="_blank" rel="noopener">@noclipepe</a></p>
+    <p class="stats">50 赞 · 3,840 浏览 · 2026-12-06 21:48 CST</p>
+    <a class="open" href="https://x.com/noclipepe/status/2129573576575758528" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="43" data-views="4197" data-time="2026-12-09 18:28 CST" data-text="单提示词、零外部资产，整段视频由代码生成 m0h explorax_">
+  <a class="thumb" href="https://x.com/exploraX_/status/2130610573687570800" target="_blank" rel="noopener">
+    <img src="media/2130610573687570800.jpg" alt="单提示词、零外部资产，整段视频由代码生成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>单提示词、零外部资产，整段视频由代码生成</h2>
+    <p class="who">m0h <a href="https://x.com/exploraX_/status/2130610573687570800" target="_blank" rel="noopener">@exploraX_</a></p>
+    <p class="stats">43 赞 · 4,197 浏览 · 2026-12-09 18:28 CST</p>
+    <a class="open" href="https://x.com/exploraX_/status/2130610573687570800" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="41" data-views="6317" data-time="2026-12-12 16:34 CST" data-text="24 小时自助洗衣店夜景，整镜代码生成 higgsfield ai 🧩 higgsfield_ai">
+  <a class="thumb" href="https://x.com/higgsfield_ai/status/2131668931282919880" target="_blank" rel="noopener">
+    <img src="media/2131668931282919880.jpg" alt="24 小时自助洗衣店夜景，整镜代码生成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>24 小时自助洗衣店夜景，整镜代码生成</h2>
+    <p class="who">Higgsfield AI 🧩 <a href="https://x.com/higgsfield_ai/status/2131668931282919880" target="_blank" rel="noopener">@higgsfield_ai</a></p>
+    <p class="stats">41 赞 · 6,317 浏览 · 2026-12-12 16:34 CST</p>
+    <a class="open" href="https://x.com/higgsfield_ai/status/2131668931282919880" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="41" data-views="809" data-time="2026-12-12 11:31 CST" data-text="astra 6.3 max 一条提示词做出完整 3d 乡村 ray🫧 ravikiran_dev7">
+  <a class="thumb" href="https://x.com/ravikiran_dev7/status/2131592628097728542" target="_blank" rel="noopener">
+    <img src="media/2131592628097728542.jpg" alt="Astra 6.3 Max 一条提示词做出完整 3D 乡村" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>Astra 6.3 Max 一条提示词做出完整 3D 乡村</h2>
+    <p class="who">Ray🫧 <a href="https://x.com/ravikiran_dev7/status/2131592628097728542" target="_blank" rel="noopener">@ravikiran_dev7</a></p>
+    <p class="stats">41 赞 · 809 浏览 · 2026-12-12 11:31 CST</p>
+    <a class="open" href="https://x.com/ravikiran_dev7/status/2131592628097728542" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="网页/产品" data-likes="36" data-views="1383" data-time="2026-12-12 06:37 CST" data-text="单提示词做出可交互 ps5 手柄 3d，多角度细节齐全 imagineart imagineart_x">
+  <a class="thumb" href="https://x.com/ImagineArt_X/status/2131518868980183072" target="_blank" rel="noopener">
+    <img src="media/2131518868980183072.jpg" alt="单提示词做出可交互 PS5 手柄 3D，多角度细节齐全" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">网页/产品</span></div>
+    <h2>单提示词做出可交互 PS5 手柄 3D，多角度细节齐全</h2>
+    <p class="who">ImagineArt <a href="https://x.com/ImagineArt_X/status/2131518868980183072" target="_blank" rel="noopener">@ImagineArt_X</a></p>
+    <p class="stats">36 赞 · 1,383 浏览 · 2026-12-12 06:37 CST</p>
+    <a class="open" href="https://x.com/ImagineArt_X/status/2131518868980183072" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="35" data-views="2349" data-time="2026-12-06 23:12 CST" data-text="生成小游戏《越轨》，作者附提示词 max maxq5xs">
+  <a class="thumb" href="https://x.com/Maxq5xs/status/2129594724462022978" target="_blank" rel="noopener">
+    <img src="media/2129594724462022978.jpg" alt="生成小游戏《越轨》，作者附提示词" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span><span class="tag">灰测期</span></div>
+    <h2>生成小游戏《越轨》，作者附提示词</h2>
+    <p class="who">Max <a href="https://x.com/Maxq5xs/status/2129594724462022978" target="_blank" rel="noopener">@Maxq5xs</a></p>
+    <p class="stats">35 赞 · 2,349 浏览 · 2026-12-06 23:12 CST</p>
+    <a class="open" href="https://x.com/Maxq5xs/status/2129594724462022978" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="31" data-views="9100" data-time="2026-12-10 08:01 CST" data-text="同题生成 3d 冰霜之剑：opus 29.3 万三角形 / 94 kb，astra 500 万三角形 / 157 mb glb；作者更喜欢 astra 的光影与粒子 jenson李 kale243222">
+  <a class="thumb" href="https://x.com/kale243222/status/2130815084519989501" target="_blank" rel="noopener">
+    <img src="media/2130815084519989501.jpg" alt="同题生成 3D 冰霜之剑：Opus 29.3 万三角形 / 94 KB，Astra 500 万三角形 / 157 MB GLB；作者更喜欢 Astra 的光影与粒子" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题生成 3D 冰霜之剑：Opus 29.3 万三角形 / 94 KB，Astra 500 万三角形 / 157 MB GLB；作者更喜欢 Astra 的光影与粒子</h2>
+    <p class="who">Jenson李 <a href="https://x.com/kale243222/status/2130815084519989501" target="_blank" rel="noopener">@kale243222</a></p>
+    <p class="stats">31 赞 · 9,100 浏览 · 2026-12-10 08:01 CST</p>
+    <a class="open" href="https://x.com/kale243222/status/2130815084519989501" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="28" data-views="1250" data-time="2026-12-07 10:06 CST" data-text="爱迪生灯泡里的透明水母，纯 three.js、零外部素材，约 5 分钟 产品晓东 qingzhoucloud">
+  <a class="thumb" href="https://x.com/qingzhoucloud/status/2129759305578717438" target="_blank" rel="noopener">
+    <img src="media/2129759305578717438.jpg" alt="爱迪生灯泡里的透明水母，纯 Three.js、零外部素材，约 5 分钟" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>爱迪生灯泡里的透明水母，纯 Three.js、零外部素材，约 5 分钟</h2>
+    <p class="who">产品晓东 <a href="https://x.com/qingzhoucloud/status/2129759305578717438" target="_blank" rel="noopener">@qingzhoucloud</a></p>
+    <p class="stats">28 赞 · 1,250 浏览 · 2026-12-07 10:06 CST</p>
+    <a class="open" href="https://x.com/qingzhoucloud/status/2129759305578717438" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="24" data-views="4250" data-time="2026-12-07 17:37 CST" data-text="领航员号空间站：灰测 astra vs gemini 4 carbon 建模 leochenx leo114119">
+  <a class="thumb" href="https://x.com/leo114119/status/2129872931543228694" target="_blank" rel="noopener">
+    <img src="media/2129872931543228694.jpg" alt="领航员号空间站：灰测 Astra vs Gemini 4 Carbon 建模" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>领航员号空间站：灰测 Astra vs Gemini 4 Carbon 建模</h2>
+    <p class="who">LeoChenX <a href="https://x.com/leo114119/status/2129872931543228694" target="_blank" rel="noopener">@leo114119</a></p>
+    <p class="stats">24 赞 · 4,250 浏览 · 2026-12-07 17:37 CST</p>
+    <a class="open" href="https://x.com/leo114119/status/2129872931543228694" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="23" data-views="1566" data-time="2026-12-12 12:33 CST" data-text="单提示词单 html 做出日式浮空城岛 3d sakata sakatayasha">
+  <a class="thumb" href="https://x.com/sakatayasha/status/2131608384076120295" target="_blank" rel="noopener">
+    <img src="media/2131608384076120295.jpg" alt="单提示词单 HTML 做出日式浮空城岛 3D" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>单提示词单 HTML 做出日式浮空城岛 3D</h2>
+    <p class="who">Sakata <a href="https://x.com/sakatayasha/status/2131608384076120295" target="_blank" rel="noopener">@sakatayasha</a></p>
+    <p class="stats">23 赞 · 1,566 浏览 · 2026-12-12 12:33 CST</p>
+    <a class="open" href="https://x.com/sakatayasha/status/2131608384076120295" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="22" data-views="1535" data-time="2026-12-12 05:47 CST" data-text="一条提示词、零修改做出整个 3d 旋转木马 florent ademaj maybeflorent">
+  <a class="thumb" href="https://x.com/MaybeFlorent/status/2131506259698573314" target="_blank" rel="noopener">
+    <img src="media/2131506259698573314.jpg" alt="一条提示词、零修改做出整个 3D 旋转木马" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>一条提示词、零修改做出整个 3D 旋转木马</h2>
+    <p class="who">Florent Ademaj <a href="https://x.com/MaybeFlorent/status/2131506259698573314" target="_blank" rel="noopener">@MaybeFlorent</a></p>
+    <p class="stats">22 赞 · 1,535 浏览 · 2026-12-12 05:47 CST</p>
+    <a class="open" href="https://x.com/MaybeFlorent/status/2131506259698573314" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="21" data-views="1983" data-time="2026-12-06 23:22 CST" data-text="灰测渲染《星际穿越》风格序列，作者称看得停不下来 ai pilled xaipilled">
+  <a class="thumb" href="https://x.com/xAIpilled/status/2129597324980822167" target="_blank" rel="noopener">
+    <img src="media/2129597324980822167.jpg" alt="灰测渲染《星际穿越》风格序列，作者称看得停不下来" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>灰测渲染《星际穿越》风格序列，作者称看得停不下来</h2>
+    <p class="who">AI Pilled <a href="https://x.com/xAIpilled/status/2129597324980822167" target="_blank" rel="noopener">@xAIpilled</a></p>
+    <p class="stats">21 赞 · 1,983 浏览 · 2026-12-06 23:22 CST</p>
+    <a class="open" href="https://x.com/xAIpilled/status/2129597324980822167" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="20" data-views="2084" data-time="2026-12-12 07:12 CST" data-text="纯代码短片：约 12 秒浓缩 138 亿年宇宙史 linus konetschnig linus_k_ai">
+  <a class="thumb" href="https://x.com/Linus_K_AI/status/2131527596517073189" target="_blank" rel="noopener">
+    <img src="media/2131527596517073189.jpg" alt="纯代码短片：约 12 秒浓缩 138 亿年宇宙史" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>纯代码短片：约 12 秒浓缩 138 亿年宇宙史</h2>
+    <p class="who">Linus Konetschnig <a href="https://x.com/Linus_K_AI/status/2131527596517073189" target="_blank" rel="noopener">@Linus_K_AI</a></p>
+    <p class="stats">20 赞 · 2,084 浏览 · 2026-12-12 07:12 CST</p>
+    <a class="open" href="https://x.com/Linus_K_AI/status/2131527596517073189" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="20" data-views="789" data-time="2026-12-12 14:00 CST" data-text="一条提示词做暴风雨场景：风暴、闪电、声音和落水全部用代码写（imagineart） imagineart imagineart_x">
+  <a class="thumb" href="https://x.com/ImagineArt_X/status/2131630130078401003" target="_blank" rel="noopener">
+    <img src="media/2131630130078401003.jpg" alt="一条提示词做暴风雨场景：风暴、闪电、声音和落水全部用代码写（ImagineArt）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>一条提示词做暴风雨场景：风暴、闪电、声音和落水全部用代码写（ImagineArt）</h2>
+    <p class="who">ImagineArt <a href="https://x.com/ImagineArt_X/status/2131630130078401003" target="_blank" rel="noopener">@ImagineArt_X</a></p>
+    <p class="stats">20 赞 · 789 浏览 · 2026-12-12 14:00 CST</p>
+    <a class="open" href="https://x.com/ImagineArt_X/status/2131630130078401003" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="19" data-views="699" data-time="2026-12-12 06:41 CST" data-text="让 astra 用电影感短片向世界自我介绍，纯代码 sharath kumar nair sharathknair">
+  <a class="thumb" href="https://x.com/sharathknair/status/2131519658146832409" target="_blank" rel="noopener">
+    <img src="media/2131519658146832409.jpg" alt="让 Astra 用电影感短片向世界自我介绍，纯代码" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>让 Astra 用电影感短片向世界自我介绍，纯代码</h2>
+    <p class="who">Sharath Kumar Nair <a href="https://x.com/sharathknair/status/2131519658146832409" target="_blank" rel="noopener">@sharathknair</a></p>
+    <p class="stats">19 赞 · 699 浏览 · 2026-12-12 06:41 CST</p>
+    <a class="open" href="https://x.com/sharathknair/status/2131519658146832409" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="19" data-views="7162" data-time="2026-12-07 16:06 CST" data-text="同题手搓「光环·万里星环穹顶」单文件对比 astra vs gemini 4 neon fini.yang finiyang">
+  <a class="thumb" href="https://x.com/FiniYang/status/2129849909897531668" target="_blank" rel="noopener">
+    <img src="media/2129849909897531668.jpg" alt="同题手搓「光环·万里星环穹顶」单文件对比 Astra vs Gemini 4 Neon" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题手搓「光环·万里星环穹顶」单文件对比 Astra vs Gemini 4 Neon</h2>
+    <p class="who">Fini.Yang <a href="https://x.com/FiniYang/status/2129849909897531668" target="_blank" rel="noopener">@FiniYang</a></p>
+    <p class="stats">19 赞 · 7,162 浏览 · 2026-12-07 16:06 CST</p>
+    <a class="open" href="https://x.com/FiniYang/status/2129849909897531668" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="17" data-views="954" data-time="2026-12-09 07:03 CST" data-text="作者展示 astra 约 18 分钟 $8.46 做出的场景，感叹能力跃升 iryhaaa iryhacodex">
+  <a class="thumb" href="https://x.com/IryhaCodex/status/2130438122659778564" target="_blank" rel="noopener">
+    <img src="media/2130438122659778564.jpg" alt="作者展示 Astra 约 18 分钟 $8.46 做出的场景，感叹能力跃升" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>作者展示 Astra 约 18 分钟 $8.46 做出的场景，感叹能力跃升</h2>
+    <p class="who">Iryhaaa <a href="https://x.com/IryhaCodex/status/2130438122659778564" target="_blank" rel="noopener">@IryhaCodex</a></p>
+    <p class="stats">17 赞 · 954 浏览 · 2026-12-09 07:03 CST</p>
+    <a class="open" href="https://x.com/IryhaCodex/status/2130438122659778564" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="16" data-views="1152" data-time="2026-12-12 16:54 CST" data-text="青绿国风动画《借月》约 30 秒，0 视频模型、0 画图工具 fini.yang finiyang">
+  <a class="thumb" href="https://x.com/FiniYang/status/2131673962073743370" target="_blank" rel="noopener">
+    <img src="media/2131673962073743370.jpg" alt="青绿国风动画《借月》约 30 秒，0 视频模型、0 画图工具" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>青绿国风动画《借月》约 30 秒，0 视频模型、0 画图工具</h2>
+    <p class="who">Fini.Yang <a href="https://x.com/FiniYang/status/2131673962073743370" target="_blank" rel="noopener">@FiniYang</a></p>
+    <p class="stats">16 赞 · 1,152 浏览 · 2026-12-12 16:54 CST</p>
+    <a class="open" href="https://x.com/FiniYang/status/2131673962073743370" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="15" data-views="1422" data-time="2026-12-06 00:09 CST" data-text="3d 无限后室泳池（poolrooms），水波与光线真实感强 产品晓东 qingzhoucloud">
+  <a class="thumb" href="https://x.com/qingzhoucloud/status/2129246872065970629" target="_blank" rel="noopener">
+    <img src="media/2129246872065970629.jpg" alt="3D 无限后室泳池（Poolrooms），水波与光线真实感强" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span><span class="tag">灰测期</span></div>
+    <h2>3D 无限后室泳池（Poolrooms），水波与光线真实感强</h2>
+    <p class="who">产品晓东 <a href="https://x.com/qingzhoucloud/status/2129246872065970629" target="_blank" rel="noopener">@qingzhoucloud</a></p>
+    <p class="stats">15 赞 · 1,422 浏览 · 2026-12-06 00:09 CST</p>
+    <a class="open" href="https://x.com/qingzhoucloud/status/2129246872065970629" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="15" data-views="835" data-time="2026-12-12 13:47 CST" data-text="马里亚纳万米海沟深海城，one prompt one shot，约 602kb 离线 html fini.yang finiyang">
+  <a class="thumb" href="https://x.com/FiniYang/status/2131626907305431518" target="_blank" rel="noopener">
+    <img src="media/2131626907305431518.jpg" alt="马里亚纳万米海沟深海城，one prompt one shot，约 602KB 离线 HTML" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>马里亚纳万米海沟深海城，one prompt one shot，约 602KB 离线 HTML</h2>
+    <p class="who">Fini.Yang <a href="https://x.com/FiniYang/status/2131626907305431518" target="_blank" rel="noopener">@FiniYang</a></p>
+    <p class="stats">15 赞 · 835 浏览 · 2026-12-12 13:47 CST</p>
+    <a class="open" href="https://x.com/FiniYang/status/2131626907305431518" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="15" data-views="1211" data-time="2026-12-12 07:07 CST" data-text="用超级马里奥风格游戏测试：high 档 10 分钟完成 dextune dextune">
+  <a class="thumb" href="https://x.com/dextune/status/2131526281120641034" target="_blank" rel="noopener">
+    <img src="media/2131526281120641034.jpg" alt="用超级马里奥风格游戏测试：high 档 10 分钟完成" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>用超级马里奥风格游戏测试：high 档 10 分钟完成</h2>
+    <p class="who">DEXTUNE <a href="https://x.com/dextune/status/2131526281120641034" target="_blank" rel="noopener">@dextune</a></p>
+    <p class="stats">15 赞 · 1,211 浏览 · 2026-12-12 07:07 CST</p>
+    <a class="open" href="https://x.com/dextune/status/2131526281120641034" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="品牌/设计" data-likes="14" data-views="300" data-time="2026-12-12 05:25 CST" data-text="单提示词整套品牌（另一作者案例） waleed waleedkafafi">
+  <a class="thumb" href="https://x.com/Waleedkafafi/status/2131500598478385238" target="_blank" rel="noopener">
+    <img src="media/2131500598478385238.jpg" alt="单提示词整套品牌（另一作者案例）" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">品牌/设计</span></div>
+    <h2>单提示词整套品牌（另一作者案例）</h2>
+    <p class="who">Waleed <a href="https://x.com/Waleedkafafi/status/2131500598478385238" target="_blank" rel="noopener">@Waleedkafafi</a></p>
+    <p class="stats">14 赞 · 300 浏览 · 2026-12-12 05:25 CST</p>
+    <a class="open" href="https://x.com/Waleedkafafi/status/2131500598478385238" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="13" data-views="506" data-time="2026-12-11 03:31 CST" data-text="同题 vice city 日落海滨大道粉色跑车（three.js）：astra 做出霓虹酒店、棕榈、车流和沙滩人群 athens athensxbt">
+  <a class="thumb" href="https://x.com/athensxbt/status/2131109558651359404" target="_blank" rel="noopener">
+    <img src="media/2131109558651359404.jpg" alt="同题 vice city 日落海滨大道粉色跑车（three.js）：Astra 做出霓虹酒店、棕榈、车流和沙滩人群" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题 vice city 日落海滨大道粉色跑车（three.js）：Astra 做出霓虹酒店、棕榈、车流和沙滩人群</h2>
+    <p class="who">Athens <a href="https://x.com/athensxbt/status/2131109558651359404" target="_blank" rel="noopener">@athensxbt</a></p>
+    <p class="stats">13 赞 · 506 浏览 · 2026-12-11 03:31 CST</p>
+    <a class="open" href="https://x.com/athensxbt/status/2131109558651359404" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="11" data-views="142" data-time="2026-12-12 18:06 CST" data-text="一枪 html + three.js，羽毛特写极细 sahil panhotra | indie builder sahilpanhotra">
+  <a class="thumb" href="https://x.com/SahilPanhotra/status/2131692053038051558" target="_blank" rel="noopener">
+    <img src="media/2131692053038051558.jpg" alt="一枪 HTML + Three.js，羽毛特写极细" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>一枪 HTML + Three.js，羽毛特写极细</h2>
+    <p class="who">Sahil Panhotra | Indie Builder <a href="https://x.com/SahilPanhotra/status/2131692053038051558" target="_blank" rel="noopener">@SahilPanhotra</a></p>
+    <p class="stats">11 赞 · 142 浏览 · 2026-12-12 18:06 CST</p>
+    <a class="open" href="https://x.com/SahilPanhotra/status/2131692053038051558" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="网页/产品" data-likes="8" data-views="219" data-time="2026-12-12 18:00 CST" data-text="手搓 astra 6.3 case 案例站，强调审美摆脱廉价 ai 味 chris chrishkai">
+  <a class="thumb" href="https://x.com/ChrisHKAI/status/2131690528005619864" target="_blank" rel="noopener">
+    <img src="media/2131690528005619864.jpg" alt="手搓 Astra 6.3 Case 案例站，强调审美摆脱廉价 AI 味" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">网页/产品</span></div>
+    <h2>手搓 Astra 6.3 Case 案例站，强调审美摆脱廉价 AI 味</h2>
+    <p class="who">Chris <a href="https://x.com/ChrisHKAI/status/2131690528005619864" target="_blank" rel="noopener">@ChrisHKAI</a></p>
+    <p class="stats">8 赞 · 219 浏览 · 2026-12-12 18:00 CST</p>
+    <a class="open" href="https://x.com/ChrisHKAI/status/2131690528005619864" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="8" data-views="1969" data-time="2026-12-06 21:51 CST" data-text="同题用乐高积木重建乐高奇异博士：astra $2.10 / 20 分钟，opus $31.40 / 23 分钟 venmil venmilxbt">
+  <a class="thumb" href="https://x.com/venmilxbt/status/2129574470918525401" target="_blank" rel="noopener">
+    <img src="media/2129574470918525401.jpg" alt="同题用乐高积木重建乐高奇异博士：Astra $2.10 / 20 分钟，Opus $31.40 / 23 分钟" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span><span class="tag">灰测期</span></div>
+    <h2>同题用乐高积木重建乐高奇异博士：Astra $2.10 / 20 分钟，Opus $31.40 / 23 分钟</h2>
+    <p class="who">Venmil <a href="https://x.com/venmilxbt/status/2129574470918525401" target="_blank" rel="noopener">@venmilxbt</a></p>
+    <p class="stats">8 赞 · 1,969 浏览 · 2026-12-06 21:51 CST</p>
+    <a class="open" href="https://x.com/venmilxbt/status/2129574470918525401" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="7" data-views="195" data-time="2026-12-12 18:06 CST" data-text="让 astra 基于既有站点想出 pokémon snap 风格游戏，ui 一发完成度高 過労@にゃっとランドforx karou2rikon">
+  <a class="thumb" href="https://x.com/karou2rikon/status/2131692267660591378" target="_blank" rel="noopener">
+    <img src="media/2131692267660591378.jpg" alt="让 Astra 基于既有站点想出 Pokémon Snap 风格游戏，UI 一发完成度高" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>让 Astra 基于既有站点想出 Pokémon Snap 风格游戏，UI 一发完成度高</h2>
+    <p class="who">過労@にゃっとランドforX <a href="https://x.com/karou2rikon/status/2131692267660591378" target="_blank" rel="noopener">@karou2rikon</a></p>
+    <p class="stats">7 赞 · 195 浏览 · 2026-12-12 18:06 CST</p>
+    <a class="open" href="https://x.com/karou2rikon/status/2131692267660591378" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="6" data-views="206" data-time="2026-12-12 18:00 CST" data-text="纯代码网页 3d 雪景微缩：远景飘雪电车，近景候车室长椅暖灯 leochenx leo114119">
+  <a class="thumb" href="https://x.com/leo114119/status/2131690533240328210" target="_blank" rel="noopener">
+    <img src="media/2131690533240328210.jpg" alt="纯代码网页 3D 雪景微缩：远景飘雪电车，近景候车室长椅暖灯" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>纯代码网页 3D 雪景微缩：远景飘雪电车，近景候车室长椅暖灯</h2>
+    <p class="who">LeoChenX <a href="https://x.com/leo114119/status/2131690533240328210" target="_blank" rel="noopener">@leo114119</a></p>
+    <p class="stats">6 赞 · 206 浏览 · 2026-12-12 18:00 CST</p>
+    <a class="open" href="https://x.com/leo114119/status/2131690533240328210" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="6" data-views="1569" data-time="2026-12-12 03:07 CST" data-text="@kristel_tech 另一部 three.js 短片：滑冰者穿越冰封峡湾，鲸鱼在冰下游动；一条提示词，不到两小时 jetbrains jetbrains">
+  <a class="thumb" href="https://x.com/jetbrains/status/2131466023669027180" target="_blank" rel="noopener">
+    <img src="media/2131466023669027180.jpg" alt="@kristel_tech 另一部 Three.js 短片：滑冰者穿越冰封峡湾，鲸鱼在冰下游动；一条提示词，不到两小时" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>@kristel_tech 另一部 Three.js 短片：滑冰者穿越冰封峡湾，鲸鱼在冰下游动；一条提示词，不到两小时</h2>
+    <p class="who">JetBrains <a href="https://x.com/jetbrains/status/2131466023669027180" target="_blank" rel="noopener">@jetbrains</a></p>
+    <p class="stats">6 赞 · 1,569 浏览 · 2026-12-12 03:07 CST</p>
+    <a class="open" href="https://x.com/jetbrains/status/2131466023669027180" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="网页/产品" data-likes="5" data-views="138" data-time="2026-12-12 18:05 CST" data-text="用 6.3 重设计官网页面，强调审美提升 程序员端哥 duange6099">
+  <a class="thumb" href="https://x.com/duange6099/status/2131691901774671887" target="_blank" rel="noopener">
+    <img src="media/2131691901774671887.jpg" alt="用 6.3 重设计官网页面，强调审美提升" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">网页/产品</span></div>
+    <h2>用 6.3 重设计官网页面，强调审美提升</h2>
+    <p class="who">程序员端哥 <a href="https://x.com/duange6099/status/2131691901774671887" target="_blank" rel="noopener">@duange6099</a></p>
+    <p class="stats">5 赞 · 138 浏览 · 2026-12-12 18:05 CST</p>
+    <a class="open" href="https://x.com/duange6099/status/2131691901774671887" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="对比" data-likes="4" data-views="86" data-time="2026-12-12 18:00 CST" data-text="云上城同题：astra 6.3 vs opus 5.5 前端/场景观感 seteiro meishengsimon">
+  <a class="thumb" href="https://x.com/meishengsimon/status/2131690538395123882" target="_blank" rel="noopener">
+    <img src="media/2131690538395123882.jpg" alt="云上城同题：Astra 6.3 vs Opus 5.5 前端/场景观感" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">对比</span></div>
+    <h2>云上城同题：Astra 6.3 vs Opus 5.5 前端/场景观感</h2>
+    <p class="who">seteiro <a href="https://x.com/meishengsimon/status/2131690538395123882" target="_blank" rel="noopener">@meishengsimon</a></p>
+    <p class="stats">4 赞 · 86 浏览 · 2026-12-12 18:00 CST</p>
+    <a class="open" href="https://x.com/meishengsimon/status/2131690538395123882" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="3" data-views="124" data-time="2026-12-12 18:08 CST" data-text="persistent 模式跑约 4 小时，做出 shenmue/gta 风格游戏雏形 alex alexfredo87">
+  <a class="thumb" href="https://x.com/alexfredo87/status/2131692562746573214" target="_blank" rel="noopener">
+    <img src="media/2131692562746573214.jpg" alt="Persistent 模式跑约 4 小时，做出 Shenmue/GTA 风格游戏雏形" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>Persistent 模式跑约 4 小时，做出 Shenmue/GTA 风格游戏雏形</h2>
+    <p class="who">Alex <a href="https://x.com/alexfredo87/status/2131692562746573214" target="_blank" rel="noopener">@alexfredo87</a></p>
+    <p class="stats">3 赞 · 124 浏览 · 2026-12-12 18:08 CST</p>
+    <a class="open" href="https://x.com/alexfredo87/status/2131692562746573214" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="2" data-views="315" data-time="2026-12-12 18:08 CST" data-text="tripo 官方：astra + tripo 3.5 做沙丘风城市，自检布局 tripo tripoai">
+  <a class="thumb" href="https://x.com/tripoai/status/2131692613615132984" target="_blank" rel="noopener">
+    <img src="media/2131692613615132984.jpg" alt="Tripo 官方：Astra + Tripo 3.5 做沙丘风城市，自检布局" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>Tripo 官方：Astra + Tripo 3.5 做沙丘风城市，自检布局</h2>
+    <p class="who">Tripo <a href="https://x.com/tripoai/status/2131692613615132984" target="_blank" rel="noopener">@tripoai</a></p>
+    <p class="stats">2 赞 · 315 浏览 · 2026-12-12 18:08 CST</p>
+    <a class="open" href="https://x.com/tripoai/status/2131692613615132984" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="0" data-views="12" data-time="2026-12-12 18:10 CST" data-text="astra + blender 做圆明园被毁前方壶胜境 roman｜用 ai 真干活 romanhunterv">
+  <a class="thumb" href="https://x.com/RomanhunterV/status/2131693111911035254" target="_blank" rel="noopener">
+    <img src="media/2131693111911035254.jpg" alt="Astra + Blender 做圆明园被毁前方壶胜境" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>Astra + Blender 做圆明园被毁前方壶胜境</h2>
+    <p class="who">Roman｜用 AI 真干活 <a href="https://x.com/RomanhunterV/status/2131693111911035254" target="_blank" rel="noopener">@RomanhunterV</a></p>
+    <p class="stats">0 赞 · 12 浏览 · 2026-12-12 18:10 CST</p>
+    <a class="open" href="https://x.com/RomanhunterV/status/2131693111911035254" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="0" data-views="19" data-time="2026-12-12 18:10 CST" data-text="片段中一切均在 blender 里由 gpt 6.3 astra 创建 alex vainshtein alex_vainshtein">
+  <a class="thumb" href="https://x.com/Alex_Vainshtein/status/2131693072861811030" target="_blank" rel="noopener">
+    <img src="media/2131693072861811030.jpg" alt="片段中一切均在 Blender 里由 GPT 6.3 Astra 创建" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>片段中一切均在 Blender 里由 GPT 6.3 Astra 创建</h2>
+    <p class="who">Alex Vainshtein <a href="https://x.com/Alex_Vainshtein/status/2131693072861811030" target="_blank" rel="noopener">@Alex_Vainshtein</a></p>
+    <p class="stats">0 赞 · 19 浏览 · 2026-12-12 18:10 CST</p>
+    <a class="open" href="https://x.com/Alex_Vainshtein/status/2131693072861811030" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="3D/动画" data-likes="0" data-views="1" data-time="2026-12-12 18:10 CST" data-text="重庆雨夜灯火与古龙穿城，宣称由 gpt-6.3 astra「拍摄」 china on a tuesday chinatuesday">
+  <a class="thumb" href="https://x.com/ChinaTuesday/status/2131693226805416320" target="_blank" rel="noopener">
+    <img src="media/2131693226805416320.jpg" alt="重庆雨夜灯火与古龙穿城，宣称由 GPT-6.3 Astra「拍摄」" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">3D/动画</span></div>
+    <h2>重庆雨夜灯火与古龙穿城，宣称由 GPT-6.3 Astra「拍摄」</h2>
+    <p class="who">China on a Tuesday <a href="https://x.com/ChinaTuesday/status/2131693226805416320" target="_blank" rel="noopener">@ChinaTuesday</a></p>
+    <p class="stats">0 赞 · 1 浏览 · 2026-12-12 18:10 CST</p>
+    <a class="open" href="https://x.com/ChinaTuesday/status/2131693226805416320" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article><article class="card" data-cat="游戏" data-likes="0" data-views="17" data-time="2026-12-12 11:31 CST" data-text="让 astra 做一座能一块块撞碎的城市 wreck yard：46,765 块、20 种工具，预告片和音乐也由 astra 做 gmoneyp gannonmay4362">
+  <a class="thumb" href="https://x.com/GannonMay4362/status/2131592744728711174" target="_blank" rel="noopener">
+    <img src="media/2131592744728711174.jpg" alt="让 Astra 做一座能一块块撞碎的城市 WRECK YARD：46,765 块、20 种工具，预告片和音乐也由 Astra 做" loading="lazy">
+  </a>
+  <div class="body">
+    <div class="meta"><span class="cat">游戏</span></div>
+    <h2>让 Astra 做一座能一块块撞碎的城市 WRECK YARD：46,765 块、20 种工具，预告片和音乐也由 Astra 做</h2>
+    <p class="who">GMoneyP <a href="https://x.com/GannonMay4362/status/2131592744728711174" target="_blank" rel="noopener">@GannonMay4362</a></p>
+    <p class="stats">0 赞 · 17 浏览 · 2026-12-12 11:31 CST</p>
+    <a class="open" href="https://x.com/GannonMay4362/status/2131592744728711174" target="_blank" rel="noopener">打开原帖</a>
+  </div>
+</article>
+</main>
+<p class="empty" id="empty">没有符合的案例。</p>
+<footer>封面来自原帖预览图，版权归原作者。完整视频请看原帖。只收录原帖明确写明用 GPT-6.3 Astra 做出来的作品。</footer>
+<script>
+const grid = document.getElementById('grid');
+const cards = [...grid.children];
+let cat = '全部';
+function apply() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const sort = document.getElementById('sort').value;
+  const shown = cards.filter(card => {
+    const okCat = cat === '全部' || card.dataset.cat === cat;
+    const okQ = !q || card.dataset.text.includes(q);
+    return okCat && okQ;
+  });
+  shown.sort((a, b) => {
+    if (sort === 'time') return b.dataset.time.localeCompare(a.dataset.time);
+    return Number(b.dataset[sort]) - Number(a.dataset[sort]);
+  });
+  cards.forEach(c => c.style.display = 'none');
+  shown.forEach(c => { c.style.display = ''; grid.appendChild(c); });
+  document.getElementById('empty').style.display = shown.length ? 'none' : 'block';
+}
+document.querySelectorAll('button[data-cat]').forEach(btn => btn.addEventListener('click', () => {
+  document.querySelectorAll('button[data-cat]').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  cat = btn.dataset.cat;
+  apply();
+}));
+document.getElementById('q').addEventListener('input', apply);
+document.getElementById('sort').addEventListener('change', apply);
+</script>
+</body>
+</html>
