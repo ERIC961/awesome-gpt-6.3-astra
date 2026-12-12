@@ -17,8 +17,8 @@
   button { font-family: inherit; font-size: 14px; background: #171c27; color: #d5dbe8; border: 1px solid #2a3346; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
   button.on { background: #e8eaf0; color: #111; border-color: #e8eaf0; }
   button small { opacity: .7; }
-  input { margin-left: auto; background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; min-width: 200px; font-family: inherit; font-size: 16px; }
-  .sort { position: relative; }
+  input { position: relative; z-index: 1; margin-left: auto; background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; min-width: 200px; font-family: inherit; font-size: 16px; }
+  .sort { position: relative; z-index: 4; }
   .sort-btn {
     background: #121722 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23c5cede' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' d='M2.2 4.3 6 8l3.8-3.7'/%3E%3C/svg%3E") right 10px center / 12px 12px no-repeat;
     color: #e8eaf0;
@@ -1363,16 +1363,48 @@ function closeSort() {
   sortMenu.hidden = true;
   sortBtn.setAttribute('aria-expanded', 'false');
 }
+function overlaps(a, b) {
+  return a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top;
+}
 function openSort() {
   sortMenu.hidden = false;
   sortBtn.setAttribute('aria-expanded', 'true');
+  sortMenu.style.top = '';
   sortMenu.style.left = '0';
   sortMenu.style.right = 'auto';
-  const pad = 12;
-  const rect = sortMenu.getBoundingClientRect();
-  if (rect.right > window.innerWidth - pad) {
+  const pad = 8;
+  const gap = 8;
+  const search = document.getElementById('q').getBoundingClientRect();
+  const root = sortRoot.getBoundingClientRect();
+  const btn = sortBtn.getBoundingClientRect();
+  let menu = sortMenu.getBoundingClientRect();
+  if (menu.right > window.innerWidth - pad) {
     sortMenu.style.left = 'auto';
     sortMenu.style.right = '0';
+    menu = sortMenu.getBoundingClientRect();
+  }
+  if (menu.left < pad) {
+    sortMenu.style.left = (pad - root.left) + 'px';
+    sortMenu.style.right = 'auto';
+    menu = sortMenu.getBoundingClientRect();
+  }
+  if (!overlaps(menu, search)) return;
+  const searchBelow = search.top >= btn.bottom - 4;
+  if (!searchBelow) {
+    if (search.left >= btn.left) {
+      sortMenu.style.left = 'auto';
+      sortMenu.style.right = '0';
+    } else {
+      sortMenu.style.left = '0';
+      sortMenu.style.right = 'auto';
+    }
+    return;
+  }
+  sortMenu.style.top = (search.bottom + gap - root.top) + 'px';
+  menu = sortMenu.getBoundingClientRect();
+  const above = btn.top - menu.height - gap;
+  if (menu.bottom > window.innerHeight - pad && above >= pad) {
+    sortMenu.style.top = (above - root.top) + 'px';
   }
 }
 function choose(value) {
