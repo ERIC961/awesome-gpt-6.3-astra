@@ -1,0 +1,14 @@
+name: 纠错 · Correction
+description: 修改署名、失效链接或作品信息 · Report credit, link or metadata errors
+title: "[纠错 / Correction] "
+body:
+  - type: input
+    attributes:
+      label: 原帖或案例 ID · Post URL or case ID
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 需要修改的内容和公开依据 · Correction and public evidence
+    validations:
+      required: true

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["releasePost", "title", "source", "metricsFetchedAtBeijing", "total", "cases"],
+  "properties": {
+    "releasePost": {"type": "string", "pattern": "^https://x[.]com/OpenAI/status/[0-9]{19}$"},
+    "title": {"type": "string", "minLength": 1},
+    "source": {"type": "string", "minLength": 1},
+    "metricsFetchedAtBeijing": {"$ref": "#/$defs/metricTime"},
+    "total": {"type": "integer", "minimum": 1},
+    "cases": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/case"}}
+  },
+  "$defs": {
+    "metricTime": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}$"},
+    "case": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "authorName", "authorUsername", "url", "createdAtBeijing", "likes", "views", "bookmarks", "reposts", "summaryZh", "summaryEn", "category", "isGrayTest", "mediaType", "preview", "previewRights", "addedAt"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[0-9]{19}$"},
+        "authorName": {"type": "string", "minLength": 1},
+        "authorUsername": {"type": "string", "pattern": "^[A-Za-z0-9_]{1,15}$"},
+        "url": {"type": "string", "pattern": "^https://x[.]com/[A-Za-z0-9_]{1,15}/status/[0-9]{19}$"},
+        "createdAtBeijing": {"type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2} CST$"},
+        "metricsFetchedAtBeijing": {"$ref": "#/$defs/metricTime"},
+        "likes": {"type": ["integer", "null"], "minimum": 0},
+        "views": {"type": ["integer", "null"], "minimum": 0},
+        "bookmarks": {"type": ["integer", "null"], "minimum": 0},
+        "reposts": {"type": ["integer", "null"], "minimum": 0},
+        "summaryZh": {"type": "string", "minLength": 1},
+        "summaryEn": {"type": "string", "minLength": 1},
+        "featured": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["order", "titleZh", "titleEn"],
+          "properties": {
+            "order": {"type": "integer", "minimum": 1},
+            "titleZh": {"type": "string", "minLength": 1},
+            "titleEn": {"type": "string", "minLength": 1}
+          }
+        },
+        "category": {"enum": ["游戏", "3D/动画", "视频理解与剪辑", "网页/产品", "品牌/设计", "代码演示", "对比"]},
+        "isGrayTest": {"type": "boolean"},
+        "mediaType": {"enum": ["视频", "图片", "无"]},
+        "preview": {"type": ["string", "null"], "pattern": "^media/[0-9]{19}[.]jpg$"},
+        "previewRights": {"enum": ["unverified", "permitted", "none"]},
+        "rightsSource": {"$ref": "#/$defs/link"},
+        "addedAt": {"type": "string", "format": "date"},
+        "verifiedAt": {"type": ["string", "null"], "format": "date"},
+        "tools": {"$ref": "#/$defs/labels"},
+        "tags": {"$ref": "#/$defs/labels"},
+        "sourceCodeUrl": {"$ref": "#/$defs/link"},
+        "demoUrl": {"$ref": "#/$defs/link"},
+        "prompt": {"type": ["string", "null"], "minLength": 1},
+        "resourceSource": {"$ref": "#/$defs/link"},
+        "titleZh": {"type": "string", "minLength": 1},
+        "titleEn": {"type": "string", "minLength": 1},
+        "slug": {"type": "string", "pattern": "^[a-z][a-z0-9]*(-[a-z0-9]+)*$"},
+        "practice": {
+          "type": "object",
+          "required": ["zh", "en"],
+          "additionalProperties": false,
+          "properties": {"zh": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}
+        },
+        "promptSource": {"type": "string", "pattern": "^https://[^\\s<>]+$"},
+        "comparisonSource": {"type": "string", "pattern": "^https://[^\\s<>]+$"},
+        "comparison": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "required": ["model"],
+            "additionalProperties": false,
+            "properties": {
+              "model": {"type": "string", "minLength": 1},
+              "minutes": {"type": "integer", "minimum": 1},
+              "usdCents": {"type": "integer", "minimum": 0}
+            }
+          }
+        },
+        "video": {
+          "type": "object",
+          "required": ["url", "source", "seconds"],
+          "additionalProperties": false,
+          "properties": {
+            "url": {
+              "type": "string",
+              "pattern": "^https://video[.]twimg[.]com/(amplify_video|ext_tw_video)/[0-9]+/(pu/)?vid/[A-Za-z0-9_/-]+[.]mp4([?]tag=[0-9]+)?$"
+            },
+            "source": {"type": "string", "pattern": "^https://[^\\s<>]+$"},
+            "seconds": {"type": "integer", "minimum": 1}
+          }
+        }
+      }
+    },
+    "link": {"type": ["string", "null"], "pattern": "^https://[^\\s<>]+$"},
+    "labels": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+  }
+}

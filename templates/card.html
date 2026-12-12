@@ -1,0 +1,17 @@
+      <article class="card" id="post-$id" data-cat="$category" data-likes="$likes" data-views="$views" data-time="$id" data-added="$added" data-resources="$available" data-text="$text"$video>
+        <div class="picture">
+          <a class="zoom" href="$path" aria-haspopup="dialog" aria-label="$view · $title">$image</a>
+          <button class="save" aria-pressed="false" aria-label="$save · @$author" title="$save">$bookmark</button>
+          $flags
+        </div>
+        <div class="body">
+          <div class="meta"><span class="category">$cat</span>$gray<a class="author" href="$url" target="_blank" rel="noopener noreferrer">@$author $ext</a></div>
+          <h2><a href="$path" aria-haspopup="dialog" class="summary">$title</a></h2>
+          <p class="excerpt">$summary</p>
+          <div class="stats">
+            $counts
+            <time datetime="$iso" title="$date UTC+8">$day</time>
+          </div>
+          <template>$detail</template>
+        </div>
+      </article>

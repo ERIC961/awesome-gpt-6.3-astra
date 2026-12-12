@@ -1,0 +1,26 @@
+name: 移除申请 · Removal
+description: 移除作品、封面或相关内容 · Request removal of a project, cover or other material
+title: "[移除 / Removal] "
+body:
+  - type: markdown
+    attributes:
+      value: Issues 公开可见，请勿提交个人证件、私人联系方式或机密文件。This form is public. Omit personal details and private documents.
+  - type: input
+    attributes:
+      label: 原帖或案例 ID · Post URL or case ID
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: 移除范围 · Removal scope
+      options:
+        - 封面 · Cover
+        - 整条作品 · Entire entry
+        - 其他 · Other
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 说明和可公开的归属信息 · Details and public attribution
+    validations:
+      required: true

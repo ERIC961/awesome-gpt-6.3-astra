@@ -1,0 +1,23 @@
+name: Check public resources
+on:
+  schedule:
+    - cron: '27 3 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['cases.json', '.github/resource-hosts.txt', 'scripts/check_links.py', '.github/workflows/links.yml']
+permissions:
+  contents: read
+concurrency:
+  group: resource-checks
+  cancel-in-progress: true
+jobs:
+  links:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 scripts/check_links.py

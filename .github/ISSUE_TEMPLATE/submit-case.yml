@@ -1,0 +1,42 @@
+name: 提交作品 · Submit a project
+description: 推荐作者公开分享的 Astra 作品 · Suggest a public Astra project
+title: "[作品 / Project] "
+body:
+  - type: input
+    id: post
+    attributes:
+      label: X 原帖 · Original X post
+      placeholder: https://x.com/username/status/…
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: 创作者或团队 · Creator or team
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类 · Category
+      options:
+        - 游戏 · Games
+        - 3D/动画 · 3D and animation
+        - 视频理解与剪辑 · Video
+        - 网页/产品 · Web
+        - 品牌/设计 · Design
+        - 代码演示 · Code
+        - 对比 · Comparisons
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: 简介和使用 GPT-6.3 Astra 的依据 · Description and evidence of GPT-6.3 Astra use
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: 演示、源码、提示词及其出处 · Demo, code, prompt and sources
+      description: 只填可公开链接。请勿上传无授权的媒体 · Public links only. Please omit unlicensed files.
