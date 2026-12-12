@@ -11,13 +11,50 @@
   header { padding: 36px 24px 12px; max-width: 1200px; margin: 0 auto; }
   h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.03em; }
   .lead { color: #aeb6c7; line-height: 1.6; max-width: 760px; }
+  .nowrap { white-space: nowrap; }
   .toolbar { position: sticky; top: 0; z-index: 2; background: rgba(11,13,18,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1d2330; }
   .toolbar-inner { max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
-  button { background: #171c27; color: #d5dbe8; border: 1px solid #2a3346; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  button { font-family: inherit; font-size: 14px; background: #171c27; color: #d5dbe8; border: 1px solid #2a3346; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
   button.on { background: #e8eaf0; color: #111; border-color: #e8eaf0; }
   button small { opacity: .7; }
-  input { margin-left: auto; background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; min-width: 200px; }
-  select { background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; }
+  input { margin-left: auto; background: #121722; color: #e8eaf0; border: 1px solid #2a3346; border-radius: 999px; padding: 7px 12px; min-width: 200px; font-family: inherit; font-size: 16px; }
+  .sort { position: relative; }
+  .sort-btn {
+    background: #121722 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath fill='none' stroke='%23c5cede' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' d='M2.2 4.3 6 8l3.8-3.7'/%3E%3C/svg%3E") right 10px center / 12px 12px no-repeat;
+    color: #e8eaf0;
+    padding: 6px 30px 6px 12px;
+    white-space: nowrap;
+  }
+  .sort-btn[aria-expanded="true"] { border-color: #5c6d8c; }
+  .sort-menu {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: max(100%, 132px);
+    margin: 0;
+    padding: 4px;
+    background: #171d2b;
+    border: 1px solid #2a3346;
+    border-radius: 12px;
+    box-shadow: 0 12px 28px rgba(0,0,0,.45);
+  }
+  .sort-menu button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    white-space: nowrap;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #e8eaf0;
+    padding: 10px 12px;
+  }
+  .sort-menu button[aria-checked="true"] { background: #1f4fd8; color: #fff; }
+  .sort-menu button:hover,
+  .sort-menu button:focus-visible { outline: none; background: #243049; }
+  .sort-menu button[aria-checked="true"]:hover,
+  .sort-menu button[aria-checked="true"]:focus-visible { background: #2a5de0; }
   main { max-width: 1200px; margin: 0 auto; padding: 20px 24px 60px; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
   .card { background: #121722; border: 1px solid #222a3a; border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
   .thumb { display: block; background: #000; aspect-ratio: 16/10; overflow: hidden; }
@@ -37,15 +74,18 @@
 <body>
 <header>
   <h1>Awesome GPT-6.3 Astra</h1>
-  <p class="lead">X 上用 GPT-6.3 Astra 做出来的作品汇总，共 113 条。每张卡片都能直接看到封面，并跳到原帖。互动数据读取于 2026-12-12 18:20（北京时间）。标了「灰测期」的是正式发布前的作品。</p>
+  <p class="lead">X 上用 GPT-6.3 Astra 做的 113 件作品。互动数据截至 2026-12-12 18:20（北京时间）。<span class="nowrap">「灰测期」</span>是正式发布前的作品。</p>
 </header>
 <div class="toolbar"><div class="toolbar-inner">
   <button class="on" data-cat="全部">全部</button><button data-cat="游戏">游戏 <small>22</small></button><button data-cat="3D/动画">3D/动画 <small>48</small></button><button data-cat="视频理解与剪辑">视频理解与剪辑 <small>4</small></button><button data-cat="网页/产品">网页/产品 <small>5</small></button><button data-cat="品牌/设计">品牌/设计 <small>2</small></button><button data-cat="代码演示">代码演示 <small>2</small></button><button data-cat="对比">对比 <small>30</small></button>
-  <select id="sort">
-    <option value="likes">按点赞</option>
-    <option value="views">按浏览</option>
-    <option value="time">按时间</option>
-  </select>
+  <div class="sort" id="sort">
+    <button type="button" class="sort-btn" aria-haspopup="true" aria-expanded="false" aria-controls="sort-menu">按点赞</button>
+    <div class="sort-menu" id="sort-menu" role="radiogroup" aria-label="排序" hidden>
+      <button type="button" role="radio" data-value="likes" aria-checked="true">按点赞</button>
+      <button type="button" role="radio" data-value="views" aria-checked="false">按浏览</button>
+      <button type="button" role="radio" data-value="time" aria-checked="false">按时间</button>
+    </div>
+  </div>
   <input id="q" type="search" placeholder="搜索作品或作者">
 </div></div>
 <main id="grid">
@@ -1299,10 +1339,13 @@
 <script>
 const grid = document.getElementById('grid');
 const cards = [...grid.children];
+const sortRoot = document.getElementById('sort');
+const sortBtn = sortRoot.querySelector('.sort-btn');
+const sortMenu = document.getElementById('sort-menu');
 let cat = '全部';
+let sort = 'likes';
 function apply() {
   const q = document.getElementById('q').value.trim().toLowerCase();
-  const sort = document.getElementById('sort').value;
   const shown = cards.filter(card => {
     const okCat = cat === '全部' || card.dataset.cat === cat;
     const okQ = !q || card.dataset.text.includes(q);
@@ -1316,6 +1359,32 @@ function apply() {
   shown.forEach(c => { c.style.display = ''; grid.appendChild(c); });
   document.getElementById('empty').style.display = shown.length ? 'none' : 'block';
 }
+function closeSort() {
+  sortMenu.hidden = true;
+  sortBtn.setAttribute('aria-expanded', 'false');
+}
+function openSort() {
+  sortMenu.hidden = false;
+  sortBtn.setAttribute('aria-expanded', 'true');
+  sortMenu.style.left = '0';
+  sortMenu.style.right = 'auto';
+  const pad = 12;
+  const rect = sortMenu.getBoundingClientRect();
+  if (rect.right > window.innerWidth - pad) {
+    sortMenu.style.left = 'auto';
+    sortMenu.style.right = '0';
+  }
+}
+function choose(value) {
+  sort = value;
+  sortMenu.querySelectorAll('[role="radio"]').forEach(btn => {
+    const on = btn.dataset.value === value;
+    btn.setAttribute('aria-checked', on ? 'true' : 'false');
+    if (on) sortBtn.textContent = btn.textContent.trim();
+  });
+  closeSort();
+  apply();
+}
 document.querySelectorAll('button[data-cat]').forEach(btn => btn.addEventListener('click', () => {
   document.querySelectorAll('button[data-cat]').forEach(b => b.classList.remove('on'));
   btn.classList.add('on');
@@ -1323,7 +1392,25 @@ document.querySelectorAll('button[data-cat]').forEach(btn => btn.addEventListene
   apply();
 }));
 document.getElementById('q').addEventListener('input', apply);
-document.getElementById('sort').addEventListener('change', apply);
+sortBtn.addEventListener('click', () => sortMenu.hidden ? openSort() : closeSort());
+sortMenu.addEventListener('click', (e) => {
+  const btn = e.target.closest('[data-value]');
+  if (btn) choose(btn.dataset.value);
+});
+document.addEventListener('click', (e) => {
+  if (!sortRoot.contains(e.target)) closeSort();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') {
+    closeSort();
+    sortBtn.focus();
+  }
+});
+sortRoot.addEventListener('focusout', () => {
+  setTimeout(() => {
+    if (!sortRoot.contains(document.activeElement)) closeSort();
+  }, 0);
+});
 </script>
 </body>
 </html>
