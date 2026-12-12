@@ -12,7 +12,7 @@
   h1 { margin: 0 0 8px; font-size: 32px; letter-spacing: -0.03em; }
   .lead { color: #aeb6c7; line-height: 1.6; max-width: 760px; }
   .nowrap { white-space: nowrap; }
-  .toolbar { position: sticky; top: 0; z-index: 2; background: rgba(11,13,18,.92); backdrop-filter: blur(10px); border-bottom: 1px solid #1d2330; }
+  .toolbar { position: sticky; top: 0; z-index: 2; background: #0b0d12; border-bottom: 1px solid #1d2330; overflow: visible; }
   .toolbar-inner { max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   button { font-family: inherit; font-size: 14px; background: #171c27; color: #d5dbe8; border: 1px solid #2a3346; border-radius: 999px; padding: 6px 12px; cursor: pointer; }
   button.on { background: #e8eaf0; color: #111; border-color: #e8eaf0; }
@@ -27,11 +27,10 @@
   }
   .sort-btn[aria-expanded="true"] { border-color: #5c6d8c; }
   .sort-menu {
-    position: absolute;
-    z-index: 5;
-    top: calc(100% + 6px);
-    left: 0;
-    min-width: max(100%, 132px);
+    position: fixed;
+    z-index: 30;
+    width: max-content;
+    min-width: 132px;
     margin: 0;
     padding: 4px;
     background: #171d2b;
@@ -1369,44 +1368,42 @@ function overlaps(a, b) {
 function openSort() {
   sortMenu.hidden = false;
   sortBtn.setAttribute('aria-expanded', 'true');
-  sortMenu.style.top = '';
-  sortMenu.style.left = '0';
-  sortMenu.style.right = 'auto';
   const pad = 8;
   const gap = 8;
   const search = document.getElementById('q').getBoundingClientRect();
-  const root = sortRoot.getBoundingClientRect();
   const btn = sortBtn.getBoundingClientRect();
+  sortMenu.style.right = 'auto';
+  sortMenu.style.bottom = 'auto';
+  sortMenu.style.top = (btn.bottom + gap) + 'px';
+  sortMenu.style.left = btn.left + 'px';
   let menu = sortMenu.getBoundingClientRect();
+  if (search.left >= btn.left && menu.right > search.left - gap) {
+    sortMenu.style.left = Math.max(pad, btn.right - menu.width) + 'px';
+    menu = sortMenu.getBoundingClientRect();
+  }
+  if (overlaps(menu, search) && search.top >= btn.bottom - 4) {
+    sortMenu.style.top = (search.bottom + gap) + 'px';
+    menu = sortMenu.getBoundingClientRect();
+  }
   if (menu.right > window.innerWidth - pad) {
-    sortMenu.style.left = 'auto';
-    sortMenu.style.right = '0';
+    sortMenu.style.left = (window.innerWidth - pad - menu.width) + 'px';
     menu = sortMenu.getBoundingClientRect();
   }
   if (menu.left < pad) {
-    sortMenu.style.left = (pad - root.left) + 'px';
-    sortMenu.style.right = 'auto';
+    sortMenu.style.left = pad + 'px';
     menu = sortMenu.getBoundingClientRect();
   }
-  if (!overlaps(menu, search)) return;
-  const searchBelow = search.top >= btn.bottom - 4;
-  if (!searchBelow) {
-    if (search.left >= btn.left) {
-      sortMenu.style.left = 'auto';
-      sortMenu.style.right = '0';
-    } else {
-      sortMenu.style.left = '0';
-      sortMenu.style.right = 'auto';
+  if (menu.bottom > window.innerHeight - pad) {
+    const above = btn.top - gap - menu.height;
+    if (above >= pad) {
+      sortMenu.style.top = above + 'px';
+      menu = sortMenu.getBoundingClientRect();
     }
-    return;
   }
-  sortMenu.style.top = (search.bottom + gap - root.top) + 'px';
-  menu = sortMenu.getBoundingClientRect();
-  const above = btn.top - menu.height - gap;
-  if (menu.bottom > window.innerHeight - pad && above >= pad) {
-    sortMenu.style.top = (above - root.top) + 'px';
-  }
+  if (overlaps(menu, search)) sortMenu.style.top = (search.bottom + gap) + 'px';
 }
+window.addEventListener('resize', () => { if (!sortMenu.hidden) openSort(); });
+window.addEventListener('scroll', () => { if (!sortMenu.hidden) openSort(); }, { passive: true });
 function choose(value) {
   sort = value;
   sortMenu.querySelectorAll('[role="radio"]').forEach(btn => {
