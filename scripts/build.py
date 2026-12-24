@@ -4,6 +4,7 @@ from html import escape
 import math
 import re
 from string import Template
+from urllib.parse import quote
 
 from validate import ROOT, SCHEMA, posted, read_catalog
 
@@ -327,6 +328,8 @@ def readme(data, en):
     rows = data['cases']
     gallery_url = BASE + ('en.html' if en else '')
     name = 'README.en.md' if en else 'README.md'
+    repo_slug = REPO.removeprefix('https://github.com/')
+    chart_repo = quote(repo_slug.lower(), safe='')
     return Template(template(name)).substitute(
         gallery=gallery_url, submit=SUBMIT, repo=REPO,
         featured=featured_grid(rows, en),
@@ -335,7 +338,8 @@ def readme(data, en):
         sources=sum(has_resource(r, 'sourceCodeUrl') for r in rows),
         count=len(rows), authors=len({c['authorUsername'].lower() for c in rows}),
         kinds=len(CATEGORIES),
-        star_history=f"https://www.star-history.com/#{REPO.removeprefix('https://github.com/')}&Date",
+        star_history=f'https://www.star-history.com/#{repo_slug}&Date',
+        star_history_svg=f'https://api.star-history.com/svg?repos={chart_repo}&type=date',
         release=data['releasePost'], cutoff=posted(data['releasePost'].split('/')[-1]).strftime('%Y-%m-%d %H:%M:%S'))
 
 

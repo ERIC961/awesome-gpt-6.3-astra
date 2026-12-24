@@ -27,4 +27,12 @@ $featured
 
 Code is licensed under [MIT](LICENSE). Original editorial summaries and arrangement are licensed under [CC BY 4.0](LICENSE-CONTENT). Third-party images, prompts and projects are excluded. See [credits and removal requests](NOTICE.md).
 
-[⭐ Star History ↗]($star_history)
+## Star History
+
+<a href="$star_history">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="${star_history_svg}&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="$star_history_svg" />
+    <img alt="Star History Chart" src="$star_history_svg" />
+  </picture>
+</a>

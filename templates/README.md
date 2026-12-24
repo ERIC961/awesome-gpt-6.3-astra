@@ -27,4 +27,12 @@ $featured
 
 代码采用 [MIT](LICENSE)，维护者原创摘要与编排采用 [CC BY 4.0](LICENSE-CONTENT)。第三方封面、提示词和作品归相应权利人所有，不包含在上述许可内。详见[署名与移除说明](NOTICE.md)。
 
-[⭐ Star History · 查看仓库收藏趋势 ↗]($star_history)
+## Star History
+
+<a href="$star_history">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="${star_history_svg}&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="$star_history_svg" />
+    <img alt="Star History Chart" src="$star_history_svg" />
+  </picture>
+</a>

@@ -102,4 +102,12 @@
 
 代码采用 [MIT](LICENSE)，维护者原创摘要与编排采用 [CC BY 4.0](LICENSE-CONTENT)。第三方封面、提示词和作品归相应权利人所有，不包含在上述许可内。详见[署名与移除说明](NOTICE.md)。
 
-[⭐ Star History · 查看仓库收藏趋势 ↗](https://www.star-history.com/#ERIC961/awesome-gpt-6.3-astra&Date)
+## Star History
+
+<a href="https://www.star-history.com/#ERIC961/awesome-gpt-6.3-astra&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date" />
+  </picture>
+</a>

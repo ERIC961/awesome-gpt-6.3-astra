@@ -102,4 +102,12 @@ A community collection of **125 projects** shared by **83 accounts** on X across
 
 Code is licensed under [MIT](LICENSE). Original editorial summaries and arrangement are licensed under [CC BY 4.0](LICENSE-CONTENT). Third-party images, prompts and projects are excluded. See [credits and removal requests](NOTICE.md).
 
-[⭐ Star History ↗](https://www.star-history.com/#ERIC961/awesome-gpt-6.3-astra&Date)
+## Star History
+
+<a href="https://www.star-history.com/#ERIC961/awesome-gpt-6.3-astra&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=eric961%2Fawesome-gpt-6.3-astra&type=date" />
+  </picture>
+</a>
